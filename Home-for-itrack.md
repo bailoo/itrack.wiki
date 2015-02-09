@@ -5,9 +5,9 @@
 Some steps are needed to use iTrack. 
 
 1. Install Apache Cassandra. When this project is created, Cassandra 2.0.9 was used. Cassandra can be installed on single-node cluster or multi-node cluster. For the sake of simplicity and for novice users, it is highly recommended to install Cassandra on single-node cluster. There are several resources on the internet to install Cassandra. Here are some of them:
-* [For All OS Systems (Recommended)](http://www.datastax.com/documentation/getting_started/doc/getting_started/gettingStartedIntro_r.html) 
-* [For Ubuntu version] https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps
-* [From Apache Cassandra]https://wiki.apache.org/cassandra/GettingStarted
+   - [For All OS Systems (Recommended)](http://www.datastax.com/documentation/getting_started/doc/getting_started/gettingStartedIntro_r.html) 
+   - [For Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps)
+   - [from Apache Cassandra Site](https://wiki.apache.org/cassandra/GettingStarted)
 
 2. Create a keyspace in your Cassandra
 
