@@ -1,0 +1,18 @@
+# Welcome to the itrack wiki!
+
+
+## Getting Started
+Some steps are needed to use iTrack. 
+
+1. Install Apache Cassandra. When this project is created, Cassandra 2.0.9 was used. Cassandra can be installed on single-node cluster or multi-node cluster. For the sake of simplicity and for novice users, it is highly recommended to install Cassandra on single-node cluster. There are several resources on the internet to install Cassandra. Here are some of them:
+* [For All OS Systems (Recommended)](http://www.datastax.com/documentation/getting_started/doc/getting_started/gettingStartedIntro_r.html) 
+* [For Ubuntu version] https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps
+* [From Apache Cassandra]https://wiki.apache.org/cassandra/GettingStarted
+
+2. Create a keyspace in your Cassandra
+
+3. Use the Schema in Database Schema Cassandra and create the two tables (in Cassandra table is usually called Column Family)
+
+3. Clone the itrack project into your working environment. 
+
+3. To Run GPS ingester sample, just change the config.properties file in gps-ingester-sample/src/main/resources/ Setthe nodes with the ip address of your cassandra. also set they keyspace using the keyspace name that you created on step 2. Afterwards, just run SampleTest.java to insert 10000 sample data to Cassandra.
