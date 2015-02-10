@@ -9,7 +9,19 @@ The following calculation is based on the assumptions:
 - each device send data every 10 seconds, 6 times every minute
 - Data will be kept for 1 year (365 days)
 
-Total Data = (820 + 984) * 6 * 60 * 24 * 365 = 5689094400 Bytes / year ~ 5.7 GB / year
+Total Data = (820 + 984) * 6 * 60 * 24 * 365 = 5689094400 Bytes / year ~ 6 GB / year
+
+For replication factor = 3
+Space for 100,000 devices = 6 GB * 100,000 * 3 = 1800 TB
+
+We will need to implement the Lambda architecture here. Older data will go on cheaper and slower storage and more recent data will go on costlier and faster storage. 
+
+Cost of storing 1800 TB on Amazon = ?
+http://aws.amazon.com/s3/pricing/
+Cost of storing 1800 TB = 
+
+Estimate Monthly cost of writing 150 TB = 
+http://calculator.s3.amazonaws.com/index.html
 
 The calculation above is just rough space estimation. Some overhead might occur but most probably it  won't be significant.
 
