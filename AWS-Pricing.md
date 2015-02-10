@@ -18,12 +18,9 @@ Space for 100,000 devices = 3 GB * 100,000 * 3 = 900 TB
 
 We will need to implement the Lambda architecture here. Older data will go on cheaper and slower storage and more recent data will go on costlier and faster storage. 
 
-Cost of storing 1800 TB on Amazon = ?
-http://aws.amazon.com/s3/pricing/
-Cost of storing 900 TB = 
+Cost of storing 900 TB on Amazon = ?
 
-Estimate Monthly cost of writing 75 TB = 
-http://calculator.s3.amazonaws.com/index.html
+Estimate Monthly cost of bandwidth writing 75 TB =  ?
 
 The calculation above is just rough space estimation. Some overhead might occur but most probably it  won't be significant.
 
