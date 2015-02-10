@@ -1,3 +1,6 @@
+Please use this to estimate AWS pricing
+http://calculator.s3.amazonaws.com/index.html#r=SIN&s=EC2&key=calc-38C1AF83-B6F8-4A9E-B427-78CEAD0F65B9
+
 This page is to give a description of how big the required space for implementing this system.
 There are two data for this system full data and last data.
 
