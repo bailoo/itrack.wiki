@@ -21,4 +21,4 @@ Some steps are needed to use iTrack.
    - Web Server (Apache, Nginx, or IIS)
    - PHP
 
-7. Place php-read-sample directory to the root directory of your web server. Inside php-read-sample there are two php files fulldata.php to display data from gps_full_data table. The other file is lastdata.php to display gps_last_data.php. 
+7. Place php-read-sample directory to the root directory of your web server. Inside php-read-sample there are two php files fulldata.php to display data from gps_full_data table. The other file is lastdata.php to display gps_last_data.php. Read latency is around 500 rows per second.
