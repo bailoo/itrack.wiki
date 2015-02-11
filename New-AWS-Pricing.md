@@ -12,7 +12,7 @@ Total size for 100,000 devices = 7 MB * 100000 = 700 GB
 
 
 The calculation from AWS:
-http://calculator.s3.amazonaws.com/index.html#r=SIN&s=EC2&key=calc-9FE0B3C6-3A0F-4EE2-9903-D004A8306481
+http://calculator.s3.amazonaws.com/index.html#r=SIN&s=EC2&key=calc-C537046A-8DC7-413A-9424-7C52892AADE0
 
 There are 5 instances for EC2 and one S3 for storage.
 
@@ -23,8 +23,9 @@ EC2:
 S3:
 - 1 instance of S3 3 TB
 
-The price include 15 GB bandwidth per month. I cannot find bandwidth for 75 TB per month. 75TB per month is quite a lot. And also it is quite strate to have that high because your total data per year is only 3 TB.
 
 Total cost for AWS is 759.34 USD / month
+
+the price include 75 TB data transfer in. 
 
  Let me know if you have other things in mind like for example Java will not be host at AWS.
