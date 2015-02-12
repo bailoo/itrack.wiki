@@ -44,5 +44,7 @@ I believe there are still several steps to push the size downwards even smaller 
   Later we put reference table elsewhere to translate what is 1 means as a version in the xml data
 - Change the server time in the data into the time difference (in seconds) between the device time and server time.
 
+By doing the above additional steps, we can push the data size down to 144 Bytes and total size (including overhead) to 194 Bytes.
+
 However, this approach will need the java listener and PHP to change the way they store and parse data from and 
 to Cassandra.
