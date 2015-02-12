@@ -34,7 +34,7 @@ Note the changes:
  - No alphabet like a, b, c. to distinguish the element. Each element are separated by semicolon. The order must be maintained by Java listener and php
  - No device time in the data, only server time. This is becuse we already put as column key
  - Message type is Change from 'NORMAL' to just 'N'.
- - Letter 'N' and 'E' in lat and lon is removed. it is better just to write the coordinate.
+ - Letter 'N' and 'E' in lat and lon are removed. it is better just to write the coordinate.
  
 By applying this trategy the size I read on cassandra is 215 Bytes. this is the data and also the overhead. 
 I calculated the overhead is around 50 Bytes. So Roughly the data size is only 165 Bytes.
