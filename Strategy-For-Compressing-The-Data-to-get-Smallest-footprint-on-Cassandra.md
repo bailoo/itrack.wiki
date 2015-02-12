@@ -1,17 +1,16 @@
 # The strategy use the following schema for full data:
 
-CREATE TABLE full_data (
-  imeih ascii,
-  dtime timestamp,
-  data ascii,
-  PRIMARY KEY (imeih, dtime)
-); 
+    CREATE TABLE full_data (
+      imeih ascii,
+      dtime timestamp,
+      data ascii,
+      PRIMARY KEY (imeih, dtime)
+    ); 
 
-Sample Insert Data:
-insert into full_data (imeih, dtime,data)
-values ('862170011627815@2015-01-29@00', 
-'2015-01-29', 
-'N;v1.45C;1;26.25148;79.86157;0.06;2015-01-29@00:00:09;2;5;3;5;6;6;3;5;0;12.88');
+    insert into full_data (imeih, dtime,data)
+    values ('862170011627815@2015-01-29@00', 
+            '2015-01-29', 
+            'N;v1.45C;1;26.25148;79.86157;0.06;2015-01-29@00:00:09;2;5;3;5;6;6;3;5;0;12.88');
 
 
 ## Here is how it works:
@@ -23,11 +22,11 @@ Dtime is just column with timestamp datatype
 2. Change all text datatype to ascii since all characters in data will be in ascii format. Can you confirm Abhishek?
 
 3. Data column contains the XML data. However, we compacted the xml to minimized the space that will be used in Cassandra.
-Sample of Full Data XML:
-<x a="NORMAL" b="v1.45C" c="1" d="26.25148N" e="79.86157E" f="0.06" g="2015-01-29 00:00:09" h="2015-01-29 00:00:08" i="2" j="5" k="3" l="5" m="6" n="6" o="3" p="5" q="0" r="12.88"/>
+    Sample of Full Data XML:
+    \<x a="NORMAL" b="v1.45C" c="1" d="26.25148N" e="79.86157E" f="0.06" g="2015-01-29 00:00:09" h="2015-01-29 00:00:08" i="2" j="5" k="3" l="5" m="6" n="6" o="3" p="5" q="0" r="12.88"/>
 
-Sample of Compacted XML data and to be store in data column:
-N;v1.45C;1;26.25148;79.86157;0.06;2015-01-29@00:00:09;2;5;3;5;6;6;3;5;0;12.88
+    Sample of Compacted XML data and to be store in data column:
+    N;v1.45C;1;26.25148;79.86157;0.06;2015-01-29@00:00:09;2;5;3;5;6;6;3;5;0;12.88
 
 Note the changes:
  - No opening and closing tags of x ('<x' nd '/>')
