@@ -31,7 +31,7 @@ Dtime is just column with timestamp datatype
 Note the changes:
  - No opening and closing tags of x ('<x' nd '/>')
  - No quotes (")
- - No alphabet like a, b, c. to distinguish the data, the order must be maintained by Java listener and php
+ - No alphabet like a, b, c. to distinguish the element. Each element are separated by semicolon. The order must be maintained by Java listener and php
  - No device time in the data, only server time. This is becuse we already put as column key
  - Message type is Change from 'NORMAL' to just 'N'.
  - Letter 'N' and 'E' in lat and lon is removed. it is better just to write the coordinate.
