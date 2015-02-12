@@ -7,6 +7,12 @@ CREATE TABLE full_data (
   PRIMARY KEY (imeih, dtime)
 ); 
 
+Sample Insert Data:
+insert into full_data (imeih, dtime,data)
+values ('862170011627815@2015-01-29@00', 
+'2015-01-29', 
+'N;v1.45C;1;26.25148;79.86157;0.06;2015-01-29@00:00:09;2;5;3;5;6;6;3;5;0;12.88');
+
 Here is how it works:
 
 1. Primary key only consists of 2 columns. The first one is sharding key/ row key (imeih). second one is column key (dtime).
