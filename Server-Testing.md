@@ -5,6 +5,7 @@ There are 2 ways to do it:
 Short Term: 
 Use an online service (start quickly for free but costly for heavier loads)
 
+http://go.blazemeter.com/startups/
 http://loadimpact.com/pricing
 https://www.blitz.io/pricing#/subscriptions
 
