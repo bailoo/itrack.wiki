@@ -1,5 +1,7 @@
 [ FORMAT -1: VTS DATA ]
-EXAMPLE : File name : 862170011627815.xml																							
+(data is coming from VTS devices)
+
+Example : File name : 862170011627815.xml																							
 FULL DATA FORMAT : 																							
 <t1>																							
 <x a="NORMAL" b="v1.45C" c="1" d="26.25148N" e="79.86157E" f="0.06" g="2015-01-29 00:00:09" h="2015-01-29 00:00:08" i="2" j="5" k="3" l="5" m="6" n="6" o="3" p="5" q="0" r="12.88"/>																						
