@@ -1,3 +1,4 @@
+[ FORMAT -1: VTS DATA ]
 EXAMPLE : File name : 862170011627815.xml																							
 FULL DATA FORMAT : 																							
 <t1>																							
@@ -37,8 +38,8 @@ s= Day Max Speed
 t= Day Max Speed Time																																	
 u = Last Halt Time														
 
-FORMAT -2: PERSON TRACKER
-(NOTE:IN THIS CASE -THE DATA IS NOT COMING FROM VTS DEVICES BUT FROM MOBILE APPLICATION)
+[ FORMAT -2: PERSON TRACKER DATA]
+(NOTE: In this case data is not coming from VTS devices but from mobile application)
 
 FULL DATA FORMAT :PERSON TRACKER
 <x a="5" b="ver4.3-(GPS-OFF)(airtel-BL-:-34)" c="1" d="0.0" e="0.0" f="-" g="2015-01-01 10:04:38" h="2015-01-01 00:09:35" ab="405,54,302396,0"/>
