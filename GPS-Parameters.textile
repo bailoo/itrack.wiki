@@ -13,6 +13,16 @@ h = Device Time
 i to p = IO’s (configurable)									
 q = Signal Strength										
 r = Supply Voltage
+ci= Cell ID
+ax = Acceleration -X Axis
+ay= Acceleration -Y Axis
+az= Acceleration -Z Axis
+mx= Maximum Acceleration -X Axis
+my= Maximum Acceleration -Y Axis
+mz= Maximum Acceleration -Z Axis
+bx= Maximum Braking -X Axis
+by= Maximum Braking -Y Axis
+bz= Maximum Braking -Z Axis
 			
 Last Seen Parameters:
 						
@@ -30,6 +40,17 @@ r = Supply Voltage
 s = Day Max Speed								
 t = Day Max Speed Time						
 u = Last Halt Time
+ci= Cell ID
+ax = Acceleration -X Axis
+ay= Acceleration -Y Axis
+az= Acceleration -Z Axis
+mx= Maximum Acceleration -X Axis
+my= Maximum Acceleration -Y Axis
+mz= Maximum Acceleration -Z Axis
+bx= Maximum Braking -X Axis
+by= Maximum Braking -Y Axis
+bz= Maximum Braking -Z Axis
+
 
 *PERSON TRACKING*
 (NOTE: In this case data is not coming from VTS devices but from mobile application)
