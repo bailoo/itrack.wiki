@@ -1,4 +1,6 @@
-FULL DATA FORMAT:
+*VEHICLE TRACKING*
+
+Full Data Parameters:
 
 a = Message Type
 b = Version									
@@ -12,8 +14,8 @@ i to p = IO’s (configurable)
 q = Signal Strength										
 r = Supply Voltage
 			
-LAST DATA FORMAT:
-									
+Last Seen Parameters:
+						
 a = Message Type									
 b = Version									
 c = Fix									
@@ -29,13 +31,12 @@ s = Day Max Speed
 t = Day Max Speed Time						
 u = Last Halt Time
 
-FORMAT -2: PERSON TRACKER DATA
+*PERSON TRACKING*
 (NOTE: In this case data is not coming from VTS devices but from mobile application)
 
-FULL DATA FORMAT :PERSON TRACKER
+Full Data Parameters
+
 <x a="5" b="ver4.3-(GPS-OFF)(airtel-BL-:-34)" c="1" d="0.0" e="0.0" f="-" g="2015-01-01 10:04:38" h="2015-01-01 00:09:35" ab="405,54,302396,0"/>
-																				
-DESCRIPTION :
 						
 a = Message Type									
 b= Version									
@@ -47,11 +48,9 @@ g = Server Time
 h = Device Time									
 ab = cell id
 								
-LAST DATA FORMAT :PERSON TRACKER
+Last Seen Parameters:
 
 <x a="5" b="ver5.3(24HR)-(GPS-OFF)(Airtel-BL-:-89-NA-API:16)" c="1" d="0.0" e="0.0" f="-" g="2015-02-11 19:04:17" h="2015-02-11 19:03:46" ab="405,54,2913,0"/>
-													
-DESCRIPTION:
 
 a = Message Type
 b= Version									
