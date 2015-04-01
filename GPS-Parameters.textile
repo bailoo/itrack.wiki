@@ -23,8 +23,9 @@ mz= Maximum Acceleration -Z Axis
 bx= Maximum Braking -X Axis
 by= Maximum Braking -Y Axis
 bz= Maximum Braking -Z Axis
-			
-Last Seen Parameters:
+	
+		
+Last Data Parameters:
 						
 a = Message Type									
 b = Version									
