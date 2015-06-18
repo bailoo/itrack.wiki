@@ -77,3 +77,8 @@
       logtime timestamp,
       PRIMARY KEY ((imei, date), dtime))
       WITH CLUSTERING ORDER BY (dtime DESC);
+
+    CREATE TABLE travellog();
+
+    CREATE TABLE datagap();
+    
