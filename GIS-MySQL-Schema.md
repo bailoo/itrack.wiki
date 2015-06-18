@@ -1,6 +1,4 @@
---
--- Table structure for table `region_detail`
---
+#Table structure for table `region_detail`
 
     CREATE TABLE IF NOT EXISTS `region_detail` (
       `region_id` int(11) NOT NULL AUTO_INCREMENT,
@@ -17,10 +15,7 @@
       PRIMARY KEY (`region_id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
 
--- --------------------------------------------------------
---
--- Table structure for table `road_intersection`
---
+#Table structure for table `road_intersection`
 
     CREATE TABLE IF NOT EXISTS `road_intersection` (
       `road_intersection_id` int(11) NOT NULL DEFAULT '0',
@@ -38,10 +33,7 @@
       PRIMARY KEY (`road_intersection_id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 
--- --------------------------------------------------------
---
--- Table structure for table `route_intersection_assignment`
---
+#Table structure for table `route_intersection_assignment`
 
     CREATE TABLE IF NOT EXISTS `route_intersection_assignment` (
       `sno` int(11) NOT NULL AUTO_INCREMENT,
@@ -55,10 +47,7 @@
       PRIMARY KEY (`sno`)
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
 
--- --------------------------------------------------------
---
--- Table structure for table `route_leg`
---
+#Table structure for table `route_leg`
 
     CREATE TABLE IF NOT EXISTS `route_leg` (
       `route_leg_id` int(11) NOT NULL AUTO_INCREMENT,
@@ -74,10 +63,7 @@
       PRIMARY KEY (`route_leg_id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
 
--- --------------------------------------------------------
---
--- Table structure for table `route_path`
---
+#Table structure for table `route_path`
 
     CREATE TABLE IF NOT EXISTS `route_path` (
       `route_path_id` int(11) NOT NULL AUTO_INCREMENT,
