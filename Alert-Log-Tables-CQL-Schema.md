@@ -37,7 +37,14 @@
       imei ascii,
       date ascii,
       starttime timestamp,
+      start_latitude ascii,
+      start_longitude ascii,
+      start_location ascii,
       endtime timestamp,
+      end_latitude ascii,
+      end_longitude ascii,
+      end_location ascii,
+      travel_duration long,
       avgspeed float,
       distance float,
       maxspeed float,
@@ -78,7 +85,41 @@
       PRIMARY KEY ((imei, date), dtime))
       WITH CLUSTERING ORDER BY (dtime DESC);
 
-    CREATE TABLE travellog();
 
-    CREATE TABLE datagap();
-    
+    CREATE TABLE travellog();
+      imei ascii,
+      date ascii,
+      starttime timestamp,
+      start_latitude ascii,
+      start_longitude ascii,
+      start_location ascii,
+      endtime timestamp,
+      end_latitude ascii,
+      end_longitude ascii,
+      end_location ascii,
+      travel_duration long,
+      avgspeed float,
+      distance float,
+      maxspeed float,
+      alerttime timestamp,
+      logtime timestamp,
+      PRIMARY KEY ((imei, date), starttime))
+      WITH CLUSTERING ORDER BY (starttime DESC);
+
+
+    CREATE TABLE loggap();
+      imei ascii,
+      date ascii,
+      type ascii,
+      starttime timestamp,
+      start_latitude ascii,
+      start_longitude ascii,
+      start_location ascii,
+      endtime timestamp,
+      end_latitude ascii,
+      end_longitude ascii,
+      end_location ascii,
+      alerttime timestamp,
+      logtime timestamp,
+      PRIMARY KEY ((imei, date), starttime))
+      WITH CLUSTERING ORDER BY (starttime DESC);
