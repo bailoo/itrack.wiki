@@ -32,28 +32,6 @@
       WITH CLUSTERING ORDER BY (dtime DESC);
     create index turnalert_roadid on turnalert(roadid);
 
-
-    CREATE TABLE nightlog(
-      imei ascii,
-      date ascii,
-      starttime timestamp,
-      start_latitude ascii,
-      start_longitude ascii,
-      start_location ascii,
-      endtime timestamp,
-      end_latitude ascii,
-      end_longitude ascii,
-      end_location ascii,
-      travel_duration long,
-      avgspeed float,
-      distance float,
-      maxspeed float,
-      alerttime timestamp,
-      logtime timestamp,
-      PRIMARY KEY ((imei, date), starttime))
-      WITH CLUSTERING ORDER BY (starttime DESC);
-
-
     CREATE TABLE distancelog(
       imei ascii,
       date ascii,
@@ -90,14 +68,14 @@
       imei ascii,
       date ascii,
       starttime timestamp,
-      start_latitude ascii,
-      start_longitude ascii,
-      start_location ascii,
+      startlatitude ascii,
+      startlongitude ascii,
+      startlocation ascii,
       endtime timestamp,
-      end_latitude ascii,
-      end_longitude ascii,
-      end_location ascii,
-      travel_duration long,
+      endlatitude ascii,
+      endlongitude ascii,
+      endlocation ascii,
+      duration long,
       avgspeed float,
       distance float,
       maxspeed float,
@@ -107,18 +85,40 @@
       WITH CLUSTERING ORDER BY (starttime DESC);
 
 
+    CREATE TABLE nightlog(
+      imei ascii,
+      date ascii,
+      starttime timestamp,
+      startlatitude ascii,
+      startlongitude ascii,
+      startlocation ascii,
+      endtime timestamp,
+      endlatitude ascii,
+      endlongitude ascii,
+      endlocation ascii,
+      duration long,
+      avgspeed float,
+      distance float,
+      maxspeed float,
+      alerttime timestamp,
+      logtime timestamp,
+      PRIMARY KEY ((imei, date), starttime))
+      WITH CLUSTERING ORDER BY (starttime DESC);
+
+
+
     CREATE TABLE loggap();
       imei ascii,
       date ascii,
       type ascii,
       starttime timestamp,
-      start_latitude ascii,
-      start_longitude ascii,
-      start_location ascii,
+      startlatitude ascii,
+      startlongitude ascii,
+      startlocation ascii,
       endtime timestamp,
-      end_latitude ascii,
-      end_longitude ascii,
-      end_location ascii,
+      endlatitude ascii,
+      endlongitude ascii,
+      endlocation ascii,
       alerttime timestamp,
       logtime timestamp,
       PRIMARY KEY ((imei, date), starttime))
