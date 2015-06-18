@@ -10,8 +10,7 @@ CREATE TABLE speedalert(
   roadid ascii,
   logtime timestamp,
   PRIMARY KEY ((imei, date), dtime))
-  WITH CLUSTERING ORDER BY (dtime DESC)
-;
+  WITH CLUSTERING ORDER BY (dtime DESC);
 create index speedalert_roadid on speedalert(roadid);
 
 
@@ -28,8 +27,7 @@ CREATE TABLE turnalert(
   roadid ascii,
   logtime timestamp,
   PRIMARY KEY ((imei, date), dtime))
-  WITH CLUSTERING ORDER BY (dtime DESC)
-;
+  WITH CLUSTERING ORDER BY (dtime DESC);
 create index turnalert_roadid on turnalert(roadid);
 
 
@@ -44,8 +42,7 @@ CREATE TABLE nightlog(
   alerttime timestamp,
   logtime timestamp,
   PRIMARY KEY ((imei, date), starttime))
-  WITH CLUSTERING ORDER BY (starttime DESC)
-;
+  WITH CLUSTERING ORDER BY (starttime DESC);
 
 
 CREATE TABLE distancelog(
@@ -59,8 +56,7 @@ CREATE TABLE distancelog(
   alerttime timestamp,
   logtime timestamp,
   PRIMARY KEY ((imei, date), starttime))
-  WITH CLUSTERING ORDER BY (starttime DESC)
-;
+  WITH CLUSTERING ORDER BY (starttime DESC);
 
 
 CREATE TABLE xroadlog(
@@ -78,5 +74,4 @@ CREATE TABLE xroadlog(
   longitude ascii,
   logtime timestamp,
   PRIMARY KEY ((imei, date), dtime))
-  WITH CLUSTERING ORDER BY (dtime DESC)
-;
+  WITH CLUSTERING ORDER BY (dtime DESC);
