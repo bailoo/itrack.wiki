@@ -107,7 +107,7 @@
 
 
 
-    CREATE TABLE loggap();
+    CREATE TABLE gaplog();
       imei ascii,
       date ascii,
       type ascii,
