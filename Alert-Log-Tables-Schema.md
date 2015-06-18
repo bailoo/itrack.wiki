@@ -1,4 +1,4 @@
-CREATE TABLE speedalert(
+#CREATE TABLE speedalert(
   imei ascii,
   date ascii,
   dtime timestamp,
@@ -14,7 +14,7 @@ CREATE TABLE speedalert(
 create index speedalert_roadid on speedalert(roadid);
 
 
-CREATE TABLE turnalert(
+#CREATE TABLE turnalert(
   imei ascii,
   date ascii,
   dtime timestamp,
@@ -31,7 +31,7 @@ CREATE TABLE turnalert(
 create index turnalert_roadid on turnalert(roadid);
 
 
-CREATE TABLE nightlog(
+#CREATE TABLE nightlog(
   imei ascii,
   date ascii,
   starttime timestamp,
@@ -59,7 +59,7 @@ CREATE TABLE distancelog(
   WITH CLUSTERING ORDER BY (starttime DESC);
 
 
-CREATE TABLE xroadlog(
+#CREATE TABLE xroadlog(
   imei ascii,
   date ascii,
   dtime timestamp,
