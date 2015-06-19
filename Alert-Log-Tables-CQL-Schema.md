@@ -63,7 +63,7 @@
       WITH CLUSTERING ORDER BY (dtime DESC);
 
 
-    CREATE TABLE travellog();
+    CREATE TABLE travellog(
       imei ascii,
       date ascii,
       starttime timestamp,
@@ -104,7 +104,7 @@
 
 
 
-    CREATE TABLE gaplog();
+    CREATE TABLE gaplog(
       imei ascii,
       date ascii,
       type ascii,
