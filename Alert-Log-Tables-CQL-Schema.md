@@ -116,7 +116,6 @@
       endlatitude ascii,
       endlongitude ascii,
       endlocation ascii,
-      alerttime timestamp,
       logtime timestamp,
       PRIMARY KEY ((imei, date), starttime))
       WITH CLUSTERING ORDER BY (starttime DESC);
