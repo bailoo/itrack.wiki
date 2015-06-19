@@ -39,8 +39,7 @@
       endtime timestamp,
       avgspeed float,
       distance float,
-      maxspeed float,
-      alerttime timestamp,
+      maxspeed float, 
       logtime timestamp,
       PRIMARY KEY ((imei, date), starttime))
       WITH CLUSTERING ORDER BY (starttime DESC);
@@ -79,7 +78,6 @@
       avgspeed float,
       distance float,
       maxspeed float,
-      alerttime timestamp,
       logtime timestamp,
       PRIMARY KEY ((imei, date), starttime))
       WITH CLUSTERING ORDER BY (starttime DESC);
@@ -100,7 +98,6 @@
       avgspeed float,
       distance float,
       maxspeed float,
-      alerttime timestamp,
       logtime timestamp,
       PRIMARY KEY ((imei, date), starttime))
       WITH CLUSTERING ORDER BY (starttime DESC);
