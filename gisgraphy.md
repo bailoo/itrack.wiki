@@ -65,4 +65,10 @@ Foreign-key constraints:
     "fk637222053aef83d26f340" FOREIGN KEY (adm) REFERENCES adm(id)  
 
 
-
+***
+Tables Column Defination:  
+**location (geometry  not null):** Location must be in long,lat  in geom format with Spatial Reference _**SRID=4326  **_
+* A Spatial Reference System Identifier (SRID) is a unique value used to unambiguously identify projected, unprojected, and local spatial coordinate system definitions. These coordinate systems form the heart of all GIS applications.  
+For more please see table : TABLE SPATIAL_REF_SYS  
+and follow:_https://en.wikipedia.org/wiki/SRID _   
+In PHP to insert in location column:_'SRID=4326;POINT('.$lng_new.' '.$lat_new.')'_  
