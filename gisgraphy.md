@@ -1,8 +1,8 @@
-Introduction
-Pillars of Gisgraphy:
-1.Gisgraphy Project or repository
-2.PostGresSQL with PostGis Support
-3.Solr Apache
+# Introduction
+## Pillars of Gisgraphy:
+### 1.Gisgraphy Project or repository
+### 2.PostGresSQL with PostGis Support
+### 3.Solr Apache
 
 Uses:
 1. We can directly query postgressql (after knowing database and its structure) to fetch location and its attributes.This will helpful when we query directly from database
