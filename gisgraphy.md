@@ -74,7 +74,10 @@ and follow:_https://en.wikipedia.org/wiki/SRID _
 In PHP to insert in location column:_'SRID=4326;POINT('.$lng_new.' '.$lat_new.')'_ 
    
 * id (bigint  not null) and featureid ( bigint  not null)   
-  Before push road ,first get max id and max feature_id from table road ,adm,politicalentity,gisfeature,country,religious,waterbody,bay,ice,stream, and many more table. See later code for pushing junction.    
+  Before push road ,first get max id and max feature_id from table road ,adm,politicalentity,gisfeature,country,religious,waterbody,bay,ice,stream, and many more table. See later code for for getting max id and feature_id   
+ 
+It must be because there is no auto increment and the same indexing of feature id will also in Solr. If mismatch then by gisgraphy webservice will not return correct data or it may not return   
+
 **Code in PHP:**  
 $max_fid1=array();  
 $max_id1=array();  
