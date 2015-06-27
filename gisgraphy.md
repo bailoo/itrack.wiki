@@ -12,4 +12,57 @@
 1. We can Push data both in Postgres sql and Solr. Currently we have code in PHP to push the data
 1. We can Pop data from postgres .Currentl we have code in both PHP and Java to pull Location. 
 
+# Requirement:
+There is a two basic requirement of gisgraphy:  
+1. Junction (Chauraha)  
+1. Road (full road and its length)  
+
+### Open Postgres SQL Database:  
+Type the following command on the Terminal (Ubuntu Linux)  
+sudo -i -u postgres  
+psql -d postgres  
+\connect gisgraphy  
+Exit out of the PostgreSQL prompt by typing:\q  
+\list or \l: list all databases  
+\dt: list all tables in the current database  
+to describe table : \d+ road  
+For more information:https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04  
+
+## Junction:
+Database Table:Road
+Structure:
+id (bigint  not null)  
+name ( character varying(200)  not null)  
+location (geometry  not null )  
+source (character varying(255) not null)  
+timezone ( character varying(40))  
+countrycode (character varying(3))  
+adm1code ( character varying(20))  
+adm2code (character varying(80))  
+adm3code ( character varying(20))  
+adm4code ( character varying(20))   
+featureid ( bigint  not null)  
+modificationdate (timestamp without time zone)  
+adm1name (character varying(200))  
+adm2name (character varying(200))  
+adm3name (character varying(200))  
+adm4name (character varying(200))  
+asciiname (character varying(200))  
+elevation (integer)  
+gtopo30 (integer)  
+population (integer)  
+featureclass (character varying(4))  
+featurecode (character varying(10))  
+adm (bigint)  
+
+Indexes:  
+    "road_pkey" PRIMARY KEY, btree (id)  
+    "road_featureid_key" UNIQUE CONSTRAINT, btree (featureid)  
+    "roadadm1codeindex" btree (adm1code)  
+    "roadgisfeaturecountryindex" btree (countrycode)  
+    "roadgisfeatureidindex" btree (featureid)  
+Foreign-key constraints:  
+    "fk637222053aef83d26f340" FOREIGN KEY (adm) REFERENCES adm(id)  
+
+
 
