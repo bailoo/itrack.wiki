@@ -76,7 +76,7 @@ In PHP to insert in location column:_'SRID=4326;POINT('.$lng_new.' '.$lat_new.')
 * id (bigint  not null) and featureid ( bigint  not null)   
   Before push road ,first get max id and max feature_id from table road ,adm,politicalentity,gisfeature,country,religious,waterbody,bay,ice,stream, and many more table. See later code for for getting max id and feature_id   
  
-It must be because there is no auto increment and the same indexing of feature id will also in Solr. If mismatch then by gisgraphy webservice will not return correct data or it may not return   
+_**It must be because there is no auto increment and the same indexing of feature id will also in Solr. If mismatch then by gisgraphy webservice will not return correct data or it may not return   **_
 
 **Code in PHP:**  
 $max_fid1=array();  
@@ -89,4 +89,44 @@ $result2 = pg_query($db_connection, "select max(r.featureid),max(r.id)  from roa
 	}  
 	$maxfid=max($max_fid1);  
 	$maxid=max($max_id1);  
+
+  
+**Featureclass and FeatureCode:**  
+These Column is optional but better to fill.  
+Example Featureclass => 'R'  
+        FeatureCode => 'RDJCT'  
+For more information see gisgraphy feature code list:**_ http://www.geonames.org/export/codes.html_**    
+
+## CODE FINAL:
+//============paramters for inserting  
+	$param_junction=array();  	
+	$solr_junction_param=array();  
+	
+	$countryCode="IN";  
+	$source="PERSONAL";  
+	$lat_new="26.479975014372428";  
+	$lng_new="80.30555248260498";  
+	$location_base='SRID=4326;POINT('.$lng_new.' '.$lat_new.')';  
+	$location_name="Gol Churaha, Kanpur";  
+	$feature_class="R";  
+	$feature_code="RDJCT"; //junction  
+	$placetype='ROAD';  
+	$country_name="India";  
+	$modificationdate=$date;	  
+	
+	$param_junction[]=array('countryCode'=>$countryCode,'source'=>$source,'location'=>$location_base,'name'=>$location_name,'featurecode'=>$feature_code,'featureclass'=>$feature_class,'modificationdate'=>$modificationdate,'lat'=>$lat_new,'lng'=>$lng_new,'country_name'=>$country_name,'placetype'=>$placetype);	  
+---  
+---  
+---  
+$query_string="insert into Road (countryCode, featureid, featureclass, featurecode, location, name, modificationdate, source, id) values ('$countryCode', $new_max_fid, '$featureclass', '$featurecode', '$location', '$name', '$modificationdate', '$source', $new_max_id)";    
+$result_insert=pg_query($db_connection,$query_string);  
+ After Success put an array for making document to push in Solr Apache 
+$solr_junction_param[]=array('country_code'=>$countryCode,'country_flag_url'=>"/images/flags/IN.png",'feature_id'=>$new_max_fid,'country_name'=>$country_name,'lat'=>$lat,'lng'=>$lng,'name'=>$name,'fully_qualified_name'=>$name,'feature_class'=>$featureclass,'feature_code'=>$featurecode,'placetype'=>$placetype,"timezone" => "","google_map_url"=>"","yahoo_map_url"=>"");  
+
+For inserting in Solr it requires api service
+
+Next Topic : Road using OpenStreetMap table  
+
+  
+
 
