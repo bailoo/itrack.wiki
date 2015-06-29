@@ -174,7 +174,21 @@ BYWAY,MINOR,SECONDARY_LINK,ROAD,PATH and many more. for see http://52.74.144.159
 Example:  
 $query_string="insert into OpenStreetMap (countryCode, gid, isIn, length, location, name, oneWay, openstreetmapId, partialSearchName, shape, streetType, textSearchName, id) values ('$countryCode', $new_max_gid, '$isIn', '$length', '$location_base', '$location_name', '$one_way', NULL, NULL, '$shape_base', '$streetType', '$textSearchName', $new_max_id)";  
 
+***  
+# POP Location via Program  
+## Pop via name, lng lat, id or code  
+1. By Curl: use curl function and this function use webservice of gisgraphy  .  
+Ex:   
+1. $url="http://52.74.144.159:8080/fulltext/fulltextsearch?q=Gooba+Garden+Road&placetype=street&country=IN&format=JSON&from=1&to=10";  
+1.  $url="http://52.74.144.159:8080/geoloc/geolocsearch?lat=$lat&lng=$lng&placetype=road&format=JSON&distance=true&from=1&to=1";  
+  
+2.By Database:  
+1. $query="SELECT name,astext(location) as lnglat,featurecode FROM road where featureid=$code ";  
+1. $query="SELECT id, name, astext(location) as lnglat,featureid, CAST (st_distance_sphere(location, st_setsrid(st_makepoint($lng,$lat),4326)) AS INT) AS d FROM road ORDER BY location <-> st_setsrid(st_makepoint($lng,$lat), 4326)  LIMIT 1";  
+
 ***
+
+
 
 
 
