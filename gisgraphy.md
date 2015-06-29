@@ -187,6 +187,8 @@ Ex:
 1. $query="SELECT id, name, astext(location) as lnglat,featureid, CAST (st_distance_sphere(location, st_setsrid(st_makepoint($lng,$lat),4326)) AS INT) AS d FROM road ORDER BY location <-> st_setsrid(st_makepoint($lng,$lat), 4326)  LIMIT 1";  
 
 ***
+# Lets Start Push and Pop the Location 
+_Following are the Step by step direction how to use function and classes(PHP and Java) to get and add location and its attributes._  
 
 
 
