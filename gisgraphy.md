@@ -125,7 +125,65 @@ $solr_junction_param[]=array('country_code'=>$countryCode,'country_flag_url'=>"/
 
 For inserting in Solr it requires api service
 
-Next Topic : Road using OpenStreetMap table  
+# Road  
+In Road there is the requirement of lat lng series to fullfill the road length and structure. For this "OpenStreetMap" table is required because table road structure not fullfill the road requirements.  
+**Table Name :OpenStreetMap**   
+
+ id ( bigint )  
+ length (double precision  )  
+ name (character varying(255) )  
+ location ( geometry  )  
+ countrycode (character varying(3) )  
+ openstreetmapid ( bigint   )  
+ oneway ( boolean  )  
+ streettype ( character varying(255) )  
+ isin ( character varying(255) )  
+ partialsearchname( text  )  
+ textsearchname  ( text )  
+ textsearchvector ( tsvector )  
+ partialsearchvector (tsvector)  
+ gid ( bigint )  
+ shape( geometry)  
+Indexes:  
+    "openstreetmap_pkey" PRIMARY KEY, btree (id)  
+    "openstreetmap_gid_key" UNIQUE CONSTRAINT, btree (gid)  
+    "openstreetmapcountryindex" btree (countrycode)  
+    "shapeindexopenstreetmap" gist (shape)  
+    "streetosmgidindex" btree (gid)  
+    "streetosmonewayindex" btree (oneway)  
+    "streetosmopenstreetmapidindex" btree (openstreetmapid)  
+    "streetosmtypeindex" btree (streettype)  
+
+***
+//before push road ,first get max id and max feature_id from table openstreetmap 
+Example:   
+$result1 = pg_query($db_connection, "SELECT max(gid) as max_gid, max(id) as max_id FROM openstreetmap");  
+$row1=pg_fetch_object($result1);  
+$maxgid=$row1->max_gid;  
+$maxid=$row1->max_id;  
+
+### Column Name Definition: 
+1. shape,location: Both of geometry type. Main difference of shape from location is shape store series of long and lat  
+ Ex: 
+$lng_lat_series="80.24960160255432 26.507440705757638,80.24931192398071 26.507167077436733,80.24919390678406  26.506960655640555, 80.24870038032532 26.506432598194902,80.24861991405487 26.506296382982715,80.24858236312866 26.505931541442614, 80.24843484163284 26.505456285593556,80.24816393852234 26.504457761849785,80.24800837039948 26.50403290656754, 80.24755775928497 26.503483232713055,80.24594843387604 26.501660769036295"; //comma sep  
+**$shape_base='SRID=4326;LINESTRING('.$lng_lat_series.')';**  
+_Note: shape will be of any form : if road is rounded then start lng,lat equal to end lng,lat_  
+2. street_type: This will be of many type : 
+BYWAY,MINOR,SECONDARY_LINK,ROAD,PATH and many more. for see http://52.74.144.159:8080/public/streetSearch.html?advancedSearch=true  
+
+Example:  
+$query_string="insert into OpenStreetMap (countryCode, gid, isIn, length, location, name, oneWay, openstreetmapId, partialSearchName, shape, streetType, textSearchName, id) values ('$countryCode', $new_max_gid, '$isIn', '$length', '$location_base', '$location_name', '$one_way', NULL, NULL, '$shape_base', '$streetType', '$textSearchName', $new_max_id)";  
+
+***
+
+
+
+ 
+
+
+
+
+
 
   
 
