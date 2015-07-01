@@ -186,7 +186,23 @@ Ex:
 1. $query="SELECT name,astext(location) as lnglat,featurecode FROM road where featureid=$code ";  
 1. $query="SELECT id, name, astext(location) as lnglat,featureid, CAST (st_distance_sphere(location, st_setsrid(st_makepoint($lng,$lat),4326)) AS INT) AS d FROM road ORDER BY location <-> st_setsrid(st_makepoint($lng,$lat), 4326)  LIMIT 1";  
 
-***
+***  
+# Advantage of Indexes  
+When constructing a query it is important to remember that only the bounding-box-based operators such as && can take advantage of the GiST spatial index. Functions such as distance() cannot use the index to optimize their operation. For example, the following query would be quite slow on a large table:  
+SELECT the_geom   
+FROM geom_table   
+WHERE ST_Distance(the_geom, ST_GeomFromText('POINT(100000 200000)', -1)) < 100  
+
+This query is selecting all the geometries in geom_table which are within 100 units of the point (100000, 200000). It will be slow because it is calculating the distance between each point in the table and our specified point, ie. one ST_Distance() calculation for each row in the table. We can avoid this by using the && operator to reduce the number of distance calculations required:  
+
+SELECT the_geom   
+FROM geom_table   
+WHERE the_geom && 'BOX3D(90900 190900, 100100 200100)'::box3d   
+  AND  
+ST_Distance(the_geom, ST_GeomFromText('POINT(100000 200000)', -1)) < 100  
+This query selects the same geometries, but it does it in a more efficient way. Assuming there is a GiST index on the_geom, the query planner will recognize that it can use the index to reduce the number of rows before calculating the result of the distance() function. Notice that the BOX3D geometry which is used in the && operation is a 200 unit square box centered on the original point - this is our "query box". The && operator uses the index to quickly reduce the result set down to only those geometries which have bounding boxes that overlap the "query box". Assuming that our query box is much smaller than the extents of the entire geometry table, this will drastically reduce the number of distance calculations that need to be done.  
+
+
 # Lets Start Push and Pop the Location 
 _Following are the Step by step direction how to use function and classes(PHP and Java) to get and add location and its attributes._  
 
