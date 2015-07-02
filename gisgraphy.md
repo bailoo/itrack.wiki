@@ -204,7 +204,18 @@ This query selects the same geometries, but it does it in a more efficient way. 
 
 
 # Lets Start Push and Pop the Location 
-_Following are the Step by step direction how to use function and classes(PHP and Java) to get and add location and its attributes._  
+_Following are the Step by step direction how to use function and classes(PHP and Java) to get and add location and its attributes._   
+
+
+# IMPORT DATA VIA PGADMIN:  
+    In pgAdmin, select the required target scheme in object tree  
+    Click on Plugins/PSQL Console  
+    Write \i /path/to/yourfile.sql  
+    Press enter  
+
+
+
+ 
 
 
 
