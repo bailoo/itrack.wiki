@@ -2,9 +2,23 @@ Install Oracle Java 7
 
 -- details here
 
-Git Pull
+INSTALL GIT :
+ubuntu@ip-172-31-62-120:sudo apt-get install git
 
--- details here
+CLONE REPOSITORY :
+ubuntu@ip-172-31-62-120:sudo git clone https://github.com/bailoo/itrack /mnt/itrack
+
+
+GIT PULL :
+Git current status for checking any new changes on server -
+ubuntu@ip-172-31-62-120:sudo git status
+
+If found any modification which are temporary, check it out using -
+ubuntu@ip-172-31-62-120:sudo git checkout filename
+
+Pull source from Git -
+ubuntu@ip-172-31-62-120:sudo git pull
+
 
 Upload Media
 
