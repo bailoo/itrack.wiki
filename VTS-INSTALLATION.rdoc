@@ -1,0 +1,11 @@
+Install Oracle Java 7
+-- details here
+
+Git Pull
+-- details here
+
+Upload Media
+-- details here
+
+Run Scripts
+-- details here
