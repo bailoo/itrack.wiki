@@ -24,6 +24,44 @@ Upload Media
 
 -- details here
 
-Run Scripts
+RUN SCRIPTS :
+===========
+cd /mnt/itrack
+sudo chmod -R 755 reportPhpBackend
 
--- details here
+cd /mnt/itrack/reportPhpBackend
+sudo vim set_links_temp.sh
+
+RUN :
+sudo sh /mnt/itrack/reportPhpBackend/set_links_temp.sh
+
+
+SCRIPT CONTENTS :
+===============
+(set_links_temp.sh)
+
+#!/bin/bash
+cd /mnt/itrack/reportPhpBackend/hourly_report/delhi
+sudo ln -s /mnt/report_temp/hourly_report/delhi/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/mumbai
+sudo ln -s /mnt/report_temp/hourly_report/mumbai/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/mumbai
+sudo ln -s /mnt/report_temp/hourly_report/mumbai/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/tanker
+sudo ln -s /mnt/report_temp/hourly_report/tanker/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/nagpur
+sudo ln -s /mnt/report_temp/hourly_report/nagpur/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/pdu
+sudo ln -s /mnt/report_temp/hourly_report/pdu/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/hourly_report/pune
+sudo ln -s /mnt/report_temp/hourly_report/pune/sent_file sent_file
+
+cd /mnt/itrack/reportPhpBackend/daily_report/motherdairy/raw_milk_db3
+sudo ln -s /mnt/report_temp/daily_report/raw_milk_db3/motherdairy/sent_file sent_file
+
