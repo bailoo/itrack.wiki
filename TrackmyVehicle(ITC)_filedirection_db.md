@@ -12,3 +12,9 @@ For Dashbord Map
 1. live_NMap.php(on root dire)  
 2. main_live_NMap.php (inside live_NMap.php) contains:googleMapApiLive_N.php is google map helper  
 3.live_js_NMap.php inside live_js_css_NMap.php  
+
+**Database:**  
+1. trip_details (in 156 server presently): used to save the created trip opened or closed  
+   trip_id (primary key), trip_staus=1 for open trip_status=0 for closed.  
+   it also include imei_no and vehicle_no,source and destination geocord , trip all information when it is created and all 9 alerts flag(DFG,S30 etc).It also include transporter_route_id used for tracking on which route and transporter name of vehicle.  
+2. For alert log(pending trigger) : trigger_log in 147 server in database
