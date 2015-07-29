@@ -1,0 +1,15 @@
+IP ADDRESS -US-East : 52.3.186.189 (to be assigned)   
+IP ADDRESS -SINGAPUR : 52.74.144.159 (ecodrivesolution.co.in)
+ 
+GO4 APPLICATION : 111.118.181.156 (itracksolution.co.in)
+GO4 DATA : 111.118.182.147 (itracksolution.com)
+IP ADDRESS -IESPL LOCAL : 122.15.24.182
+
+Developer Domain  :
+api.wpdvlpr.com
+itrack.wpdvlpr.com
+dev.wpdvlpr.com
+
+
+itrackrtd.co.in
+
