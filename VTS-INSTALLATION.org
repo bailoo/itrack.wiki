@@ -90,7 +90,7 @@ create database iespl_ims
 [root@itracksolution DATABASES]# mysqldump -u root -p iespl_bill > iespl_bill_2015_07_29.sql  
 [root@itracksolution DATABASES]# mysqldump -u root -p iespl_ims > iespl_ims_2015_07_29.sql  
 
-  
+ 
 1. SOURCE -> DESTINATION  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r howheel_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r iespl_bill_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
