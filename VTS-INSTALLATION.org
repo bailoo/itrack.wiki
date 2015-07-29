@@ -1,15 +1,11 @@
 * INSTALL SOFTWARE :
 
-Install Mysql 5.5,   
+Install Mysql 5.5  
+Install Php latest version  
+Install apache versio  
+Install Oracle Java 7  
 
-Install Php latest version,    
-
-Install apache version,    
-
-Install Oracle Java 7    
-
-
--- details here
+-- details here  
 
 INSTALL GIT :
 ubuntu@ip-172-31-62-120:sudo apt-get install git
