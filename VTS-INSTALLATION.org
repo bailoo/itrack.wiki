@@ -72,8 +72,7 @@ cd /mnt/itrack/reportPhpBackend/daily_report/motherdairy/raw_milk_db3
 sudo ln -s /mnt/report_temp/daily_report/raw_milk_db3/motherdairy/sent_file sent_file
 
 
-*** DATABASE BACKUP AND INSTALLATION :
-
+*** DATABASE BACKUP AND INSTALLATION :  
 
 (1).Login to mysql and create blank database  
 create database iespl_vts_beta  
@@ -95,3 +94,15 @@ create database iespl_ims
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r howheel_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r iespl_bill_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r iespl_ims_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
+
+
+## DIRECTORY STRUCTURE (SUPPORTING GIT-IGNORED DIRECTORIES)  
+mv components contactform GCM gps_display graph images installation_info io_log live new_backup setup vts_beta vtsinfo webroot temp_beta/
+
+mv _class _tcpdf_5.0.002 alert_report android_app_info area_violation client_map_feature_data csv_reports daily_report daily_vehicle_status demo_group download download_data_files downloadShiftFile Excel excel_lib exception_timing_files gps_report invoice_data jpgraph junkFiles last_data_alert lib lib_test locale location_js mail_api mail_service map_window master_tmp monthly_report pdf_reports PHPExcel PHPExcel2 phpmailer PHPMailer_5.2.4 processed_data_files route_map_data schedule_location_data taseen test_ajax_location test_hourly_report test_location_ok test_sales test_upload test_web_service_soaptestPhp tmp tmp_active_vehicle tmp_upload_file TreeViewNew tripinfo upload upload_data_files web_service_soap temp_php/
+
+tar -zcvf temp_beta.tar.gz temp_beta  
+tar -zcvf temp_php.tar.gz temp_php  
+
+scp -i iTrack -r temp_beta.tar.gz ubuntu@52.3.186.189:/mnt/upload    
+scp -i iTrack -r temp_php.tar.gz ubuntu@52.3.186.189:/mnt/upload    
