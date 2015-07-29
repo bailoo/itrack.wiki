@@ -75,7 +75,7 @@ sudo ln -s /mnt/report_temp/daily_report/raw_milk_db3/motherdairy/sent_file sent
 *** DATABASE BACKUP AND INSTALLATION :
 
 
-1. Login to mysql and create blank database  
+(1).Login to mysql and create blank database  
 create database iespl_vts_beta  
 create database alert_session  
 create database howheel  
@@ -83,7 +83,7 @@ create database iespl_bill
 create database iespl_ims  
 
 
-1. SOURCE -> SOURCE  
+(2).SOURCE -> SOURCE  
 [root@itracksolution DATABASES]# mysqldump -u root -p iespl_vts_beta > iespl_vts_beta_2015_07_29.sql  
 [root@itracksolution DATABASES]# mysqldump -u root -p alert_session > alert_session_2015_07_29.sql  
 [root@itracksolution DATABASES]# mysqldump -u root -p howheel > howheel_2015_07_29.sql  
@@ -91,7 +91,7 @@ create database iespl_ims
 [root@itracksolution DATABASES]# mysqldump -u root -p iespl_ims > iespl_ims_2015_07_29.sql  
 
  
-1. SOURCE -> DESTINATION  
+(3).SOURCE -> DESTINATION  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r howheel_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r iespl_bill_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
 [root@itracksolution DATABASES]# scp -i iTrack.pem -r iespl_ims_2015_07_29.sql ubuntu@52.3.186.189:/mnt/upload/  
