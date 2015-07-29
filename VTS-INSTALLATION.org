@@ -1,9 +1,9 @@
 * INSTALL SOFTWARE :
 
-Install Mysql 5.5  
-Install Php latest version  
-Install apache versio  
-Install Oracle Java 7  
+* Install Mysql 5.5  
+* Install Php latest version  
+* Install apache versio  
+* Install Oracle Java 7  
 
 -- details here  
 
