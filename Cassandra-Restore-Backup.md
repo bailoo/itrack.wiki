@@ -36,7 +36,7 @@ find -name *.lzo -delete
 
 sudo service cassandra stop
 
-#mv all backup and snapshot files to gps/table-name
+move all backup and snapshot files to gps/table-name
 		
 for i in `ls`; do dir=`echo $i | cut -d "-" -f 1`; sudo mkdir /var/lib/cassandra/data/gps/$dir; sudo mv $i/backups/* /var/lib/cassandra/data/gps/$dir; sudo mv $i/snapshots/*/* /var/lib/cassandra/data/gps/$dir; done
 
@@ -44,7 +44,7 @@ sudo chown -R cassandra.cassandra /var/lib/cassandra/data
 
 sudo service cassandra start
 		
-#wait till cpu and io activity ceases. monitor by htop and iotop
+wait till cpu and io activity ceases. monitor by htop and iotop
 		
 nodetool repair -pr gps
 
