@@ -2,12 +2,42 @@
 
 
 ## Getting Started
-Some steps are needed to use iTrack. 
 
-1. Install Apache Cassandra. When this project is created, Cassandra 2.0.9 was used. Cassandra can be installed on single-node cluster or multi-node cluster. For the sake of simplicity and for novice users, it is highly recommended to install Cassandra on single-node cluster. There are several resources on the internet to install Cassandra. Here are some of them:
-   - [For All OS Systems (Recommended)](http://www.datastax.com/documentation/getting_started/doc/getting_started/gettingStartedIntro_r.html) 
-   - [For Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps)
-   - [from Apache Cassandra Site](https://wiki.apache.org/cassandra/GettingStarted)
+
+1. Install Apache Cassandra. On AWS use Datastax AMI to install Cassandra as it provides a production ready image with raided disks, Java environment etc. 
+
+Otherwise Install Cassandra from Datastax repository
+
+	A. Install Oracle Java
+		sudo apt-get update
+		mkdir install
+		cd install
+		wget --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u5-b13/jdk-8u5-linux-x64.tar.gz
+		#or http://download.oracle.com/otn-pub/java/jdk/7u79-b15/jdk-7u79-linux-x64.tar.gz
+		Untar and install
+		Update alternatives
+		java -version
+		echo $JAVA_HOME
+
+		
+	B. Install Cassandra 
+		echo "deb http://debian.datastax.com/community stable main" | sudo tee -a /etc/apt/sources.list.d/cassandra.sources.list
+		curl -L http://debian.datastax.com/debian/repo_key | sudo apt-key add -
+		sudo apt-get update
+		sudo apt-get install dsc22		
+		nodetool status
+		sudo service cassandra stop
+		sudo mv /var/lib/cassandra/ /mnt/cassandra
+		sudo mv /var/log/cassandra/ /mnt/cassandra/logs
+		sudo ln -s /mnt/cassandra/ /var/lib/cassandra
+		sudo ln -s /mnt/cassandra/logs/ /var/log/cassandra
+		sudo chown -R cassandra.cassandra /mnt/cassandra/
+		sudo service cassandra start 
+		nodetool status
+
+		Download jna.jar
+		wget http://java.net/projects/jna/sources/svn/content/tags/3.3.0/jnalib/dist/jna.jar?rev=1208	
+		Where to put jna.jar?
 
 2. Create a keyspace in your Cassandra
 
