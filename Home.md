@@ -1,7 +1,4 @@
-# Welcome to the itrack wiki!
-
-
-## Getting Started
+# INSTALLATION
 
 
 1. Install Apache Cassandra. On AWS use Datastax AMI to install Cassandra as it provides a production ready image with raided disks, Java environment etc. 
