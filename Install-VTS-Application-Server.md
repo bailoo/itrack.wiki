@@ -16,10 +16,15 @@ Instance does not have any ephemeral storage
 5. Configure time zone IST
 
 6. Apache logging
+
   Edit /etc/logrotate.d/apache2
+
   size 100M
+
   rotate 2
 
   Edit /etc/apache2/apache2.conf
+
   LogLevel crit
-  sudo service apache restart
+
+sudo service apache restart
