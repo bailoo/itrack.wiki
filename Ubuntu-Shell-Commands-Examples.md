@@ -22,6 +22,21 @@ yum -y install openssh-clients
 ## EX: OUTPUT MYSQL QUERY TO CSV    
 SELECT lorry_no,vehicle_no,tanker_type,email,mobile,qty_kg,fat_percentage,snf_percentage,fat_kg,create_id,create_date, edit_id,edit_date,unload_accept_time,close_time,system_time from invoice_mdrm where close_time ='0000-00-00 00:00:00' order by sno desc INTO OUTFILE 'rawmilk_closed_invoices.csv' FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n';  
 
+## CHANGE MYSQL PASSWORD
+1) Login to the MySQL server, type the following command at the shell prompt:  
+$ mysql -u root -p  
+
+2) Use the mysql database (type commands at the mysql> prompt):  
+mysql> use mysql;  
+
+3) Change password for a user:  
+mysql> update user set password=PASSWORD("newpass") where User='ENTER-USER-NAME-HERE';  
+
+4) Reload privileges:  
+mysql> flush privileges;  
+mysql> quit  
+(URL : https://www.howtoforge.com/setting-changing-resetting-mysql-root-passwords )
+
 ### Enable byobu  
 byobu -enable
 
