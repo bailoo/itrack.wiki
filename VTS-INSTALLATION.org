@@ -106,3 +106,7 @@ tar -zcvf temp_php.tar.gz temp_php
 
 scp -i iTrack -r temp_beta.tar.gz ubuntu@52.3.186.189:/mnt/upload    
 scp -i iTrack -r temp_php.tar.gz ubuntu@52.3.186.189:/mnt/upload    
+
+*** On Fedora(16/17) PHP-MYSQL on Old Server  
+please follow the link : https://www.howtoforge.com/installing-apache2-with-php5-and-mysql-support-on-fedora-17-lamp-p2  
+
