@@ -3,3 +3,6 @@
 git rm -r --cached FolderName  
 git commit -m "Removed folder from repository"  
 git push origin taseen   
+
+### Clone repository
+sudo git clone https://github.com/bailoo/itrack
