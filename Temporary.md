@@ -1,0 +1,1 @@
+http://api.wpdvlpr.com/trunclastlog/lastloginMySQL
