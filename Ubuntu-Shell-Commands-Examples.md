@@ -1,3 +1,6 @@
+### Set Key permission to private  
+sudo chmod 400 key.pem  
+
 ### GIT help  
 git help -a
 
