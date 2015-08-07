@@ -18,3 +18,30 @@ http://220.226.105.72/RtrackWebservice/track.asmx
 ### 6.ARYA OMNITALK (SOAP API)  
 http://118.67.240.88:5009/Service.asmx  
 
+
+### 156 table
++----------------------------+---------------+
+| gps_vendor_name            | gps_vendor_id |
++----------------------------+---------------+
+| eTrans Solutions Pvt. Ltd. |             4 |
+| IESPL                      |          NULL |
+| Omnitalk                   |            15 |
+| Noviretech                 |            16 |
+| RIDDHI INFO.               |             3 |
+| SQS Technology             |             9 |
+| ADITI TRACKING             |             8 |
+| NEW WAVES                  |            13 |
+| NovireTechnologies         |            10 |
++----------------------------+---------------+  
+
+### 147 table
++-----+------------+---------------------+
+| sno | vendor     | last_time           |
++-----+------------+---------------------+
+|   1 | omnitalk   | 2015-08-06 00:00:00 |
+|   2 | newwaves   | 2015-08-06 00:00:00 |
+|   3 | aditi      | 2015-08-06 00:00:00 |
+|   4 | riddhi     | 2015-08-06 00:00:00 |
+|   5 | noviretech | 2015-08-06 00:00:00 |
+|   6 | sqs        | 2015-08-06 00:00:00 |
++-----+------------+---------------------+
