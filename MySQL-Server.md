@@ -11,6 +11,13 @@ database: itrack
 ### Syntax  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p
 
+### EXPORT  
+mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2015_08_07.sql
+
+### IMPORT  
+mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta  < transporter_chilling_plant_assignment.sql
+mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta < invoice_mdrm.sql
+
 ##Configuration
 
 ###Java
