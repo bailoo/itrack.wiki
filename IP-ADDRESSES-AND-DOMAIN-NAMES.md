@@ -2,8 +2,10 @@
 54.175.45.115
 
 ### IP ADDRESS -US-East :   
-52.3.186.189 (to be assigned)   
-IP ADDRESS -SINGAPUR : 52.74.144.159 (ecodrivesolution.co.in)
+52.3.186.189
+  
+### IP ADDRESS -SINGAPUR :   
+52.74.144.159 (ecodrivesolution.co.in)  
  
 GO4 APPLICATION : 111.118.181.156 (itracksolution.co.in)
 GO4 DATA : 111.118.182.147 (itracksolution.com)
