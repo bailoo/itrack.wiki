@@ -6,3 +6,9 @@ git push origin taseen
 
 ### Clone repository
 sudo git clone https://github.com/bailoo/itrack
+
+### Local git command  
+sudo git add  
+sudo git commit  
+sudo git pull  
+
