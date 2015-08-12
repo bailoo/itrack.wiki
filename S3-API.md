@@ -21,3 +21,9 @@ Argument:
 overwrite - 0 means does not overwrite, 1 means overwrite
 return type: boolean
 true if file copied, false if not copied
+
+listFile(String S3Path)
+return type: string array - array of filename
+
+listDir(String S3Path)
+return type: string array - array of Dirname
