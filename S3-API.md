@@ -1,0 +1,23 @@
+makeDirS3(String Path, String DirName)
+return Type: boolean
+True if created or already exixts, false if not created
+
+dirExistsS3(String Path, String DirName)
+return Type: boolean
+True if exists, False is does not exists
+
+fileExistsS3(String Path, String Filename)
+return Type: boolean
+True if exists, false if does not exists
+
+uploadFile(String S3Path, String LocalFilePath, boolean overwrite)
+Argument:
+overwrite - 0 means does not overwrite, 1 means overwrite
+return type: boolean
+true if file uploaded, false if not uploaded
+
+copyFile(String S3Path, String S3Filename, String LocalPath, boolean overwrite)
+Argument:
+overwrite - 0 means does not overwrite, 1 means overwrite
+return type: boolean
+true if file copied, false if not copied
