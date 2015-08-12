@@ -27,3 +27,11 @@ return type: string array - array of filename
 
 listDir(String S3Path)
 return type: string array - array of Dirname
+
+delFile(String S3Path,String S3Filename)
+return type: boolean
+true if file deleted, false if not deleted
+
+delDir(String S3Path,String S3Dirname)
+return type: boolean
+true if Dir deleted, false if not deleted
