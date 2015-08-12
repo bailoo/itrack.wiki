@@ -16,6 +16,13 @@ api.wpdvlpr.com
 itrack.wpdvlpr.com
 dev.wpdvlpr.com
 
-
 itrackrtd.co.in
+
+### Connection String  
+ssh ubuntu@54.175.45.115 -i key.pem		//Analytics Server  
+ssh ubuntu@52.20.25.249 -i key.pem		//Listener Server  
+ssh ubuntu@52.3.186.189 -i key.pem		//Web Server  
+
+
+
 
