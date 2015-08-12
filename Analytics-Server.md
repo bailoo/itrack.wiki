@@ -11,3 +11,9 @@ sudo apt-get install php5-mysql php5-gd
 sudo apt-get install mysql-client  
 sudo apt-get install php5-curl  
 
+
+##Change TimeZone
+
+sudo rm /etc/localtime
+
+sudo ln -s /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
