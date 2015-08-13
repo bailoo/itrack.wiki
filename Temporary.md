@@ -6,3 +6,7 @@ sudo rm -rf /mnt/itrack/beta/src/php/gps_report/231/master
 Application-189 server  
 sudo scp -i /mnt/upload/iTrack.pem -r /mnt/itrack/beta/src/php/gps_report/231/master    ubuntu@54.175.45.115:/mnt/itrack/beta/src/php/gps_report/231/  
 
+
+### VTSINFO
+SELECT DISTINCT vehicle.vehicle_name, vehicle_grouping.account_id FROM vehicle,vehicle_grouping,vehicle_assignment WHERE vehicle.vehicle_id = vehicle_assignment.vehicle_id AND vehicle_assignment.vehicle_id = vehicle_grouping.vehicle_id AND vehicle_assignment.device_imei_no='$imei1' AND vehicle.status=1 AND vehicle_assignment.status=1  
+
