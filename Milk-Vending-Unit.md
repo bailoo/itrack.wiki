@@ -89,5 +89,33 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
+5.	filling_unit_adultrations(in mysql)  
+
+
+|SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE |
+|-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
+|0	|sno	|Int(15)	|NO	|Primary key	|  |
+|1	|msgType	|Varchar(20)	|NO	|a	|COMM | 
+|2	|version	|Varchar(10)	|YES	|b	|V1.8  |
+|3	|lat	|Varchar(30)	|YES	|d	|19.05466N  |
+|4	|lng	|Varchar(30)	|YES	|e	|72.92502E  |
+|5	|serverDatetime	|datetime	|NO	|g	|yyyy-mm-dd hh:mm:ss|  
+|6	|deviceDatetime	|datetime	|NO	|h	|yyyy-mm-dd hh:mm:ss | 
+|7	|doorOpenFlag	|Varchar(1)	|YES	|o	|1 | 
+|8	|authOpen	|Varchar(1)	|YES	|p	|1 | 
+|9	|doorOpenTime	|datetime	|YES	|y	|yyyy-mm-dd hh:mm:ss|  
+|10	|doorCloseTime	|datetime	|YES	|z	|yyyy-mm-dd hh:mm:ss|  
+|11	|initialMilkQty	|Varchar(11)	|YES	|r	|-2.41|  
+|12	|finalMilkQty	|Varchar(11)	|YES	|s	|66  |
+|13	|initialMilkTime	|datetime	|YES	|k	|yyyy-mm-dd hh:mm:ss | 
+|14	|finalMilkTime	|datetime	|YES	l	|yyyy-mm-dd hh:mm:ss | 
+|15	|milkGapStartTime	|datetime	|YES	|u	|yyyy-mm-dd hh:mm:ss | 
+|16	|milkGapStopTime	|datetime	|YES	|v	|yyyy-mm-dd hh:mm:ss  |
+|17	|adultrationType	|Varchar(11)	|NO	|at	|4 or 5  |
+
+   Adultration type 4= for adultration less than 5 liter
+   Adultration type=5  for adultration is more than 5  and above liter  
+
+
 
 
