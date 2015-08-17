@@ -64,6 +64,29 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2),mil
 Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), milk_filling(3),adultration(4),adultration2(5)  
 
 
+4.	filling_unit_milk_fillings (on mysql)  
+
+|SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE        |  
+|-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|
+|0	|sno	|int(15)	|NO	|Primary key | 	
+|1	|msgType	|Varchar(20)	|NO	|a	|COMM | 
+|2	|version	|Varchar(10)	|YES	|b	|V1.8  |
+|3	|lat	|Varchar(30)	|YES	|d	|19.05466N  |
+|4	|lng	|Varchar(30)	|YES	|e	|72.92502E  |
+|5	|serverDatetime	|datetime	|NO	|g	yyyy-mm-dd hh:mm:ss  
+|6	|deviceDatetime	|datetime	|NO	|h	yyyy-mm-dd hh:mm:ss  
+|7	|authOpen	|Varchar(1)	|YES	|p	|0    | 
+|8	|doorOpenTime	|datetime	|YES	|y	|yyyy-mm-dd hh:mm:ss | 
+|9	|doorCloseTime	|datetime	|YES	|z	|yyyy-mm-dd hh:mm:ss | 
+|10	|initialMilkQty	|Varchar(11)	|YES	|r	|-0.48|  
+|11	|finalMilkQty	|Varchar(11)	|YES	|s	|-2.41  |
+|12	|initialMilkTime	|datetime	|YES	|k	|        
+|13	|finalMilkTime	|datetime	|YES	|l	|    |       
+|14	|specifiedMilkQty	|Varchar(11)	|YES	|t	|208.0  |
+|15	|milkDensity	|Varchar(11)	|YES	|f	|1.030|  
+|16	|chemicalLevel	|Varchar(11)	|YES	|cl	|3  |
+|17	|chemicalQty	|Varchar(11)	|YES	|cq	|8.76  |
+
 
 
 
