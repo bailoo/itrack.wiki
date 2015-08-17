@@ -1,6 +1,6 @@
 Database Table Required  
 
-1.	filling_unit_regulars  (on Casanadra)  
+1. filling_unit_regulars  (on Casanadra)  
   
 |SL	|FIELD_NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE                 |  
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:----------------------:|  
@@ -26,7 +26,7 @@ Database Table Required
 
 
 
-2.	filling_unit_alarms (on mysql)  
+2. filling_unit_alarms (on mysql)   
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE            |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-----------------:|  
@@ -44,7 +44,7 @@ Database Table Required
 
 Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2),milk_filling(3) ,adultration(4),adultration2(5)  
 
-3.	filling_unit_values (on mysql)  
+3. filling_unit_values (on mysql)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE              |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------------:|  
@@ -64,7 +64,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2),mil
 Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), milk_filling(3),adultration(4),adultration2(5)  
 
 
-4.	filling_unit_milk_fillings (on mysql)  
+4. filling_unit_milk_fillings (on mysql)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE        |  
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|
@@ -89,7 +89,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
-5.	filling_unit_adultrations(in mysql)  
+5. filling_unit_adultrations(in mysql)  
 
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE |
@@ -117,7 +117,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
    Adultration type=5  for adultration is more than 5  and above liter  
 
 
-6.	filling_unit_cip_cleaning(in mysql)  
+6. filling_unit_cip_cleaning(in mysql)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  | 
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -134,7 +134,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
-7.	dispensing_unit(in casandra)  
+7. dispensing_unit(in casandra)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE      |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -152,7 +152,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 |11	|status	|Varchar(1)	|YES	st	|1 | 
 |12	|milkRate	|Varchar(11)	|YES	|mr	|23.98 |   
 
-8.	mode_unit(in casandra)  
+8. mode_unit(in casandra)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -169,6 +169,18 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 |10	|modeType	|Varchar(20)	|NO	|Mt	|Card or cash or coin|  
 
 This common table  for coin_unit,rfid_unit,remote_unit  
+
+9. error_log (in casandra)  
+
+
+|SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  |
+|-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
+|1	|sno	|Int(15)	|NO	|Primary key	|  
+|2	|serverDatetime	|datetime	|NO	|g	|yyyy-mm-dd hh:mm:ss | 
+|3	|dataLog	|Varchar(300)	|YES	|er	|Long string  |
+
+
+
 
 
 
