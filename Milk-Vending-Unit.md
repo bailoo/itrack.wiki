@@ -160,8 +160,8 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2),mil
 |7      |imei           |varchar(20)    |NO     |x      |xxxxxxxxxxxxxxx|
 |8	|milkQty	|Varchar(11)	|YES	|i	|11.09|  
 |9	|milkAmtPaid	|Varchar(11)	|YES	|j	|222  |  
-|10	|cardId	|Varchar(40)	|YES	|P	|Xxxxxxxxxxxxxx or blank | 
-|11	|modeType	|Varchar(20)	|NO	|Mt	|Card or cash or coin|  
+|10	|cardId	|Varchar(40)	|YES	|p	|ppppppppppppppppppppppppppp or blank | 
+|11	|modeType	|Varchar(20)	|NO	|mt	|Card or cash or coin|  
 
 This common table  for coin_unit,rfid_unit,remote_unit  
 
