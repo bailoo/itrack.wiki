@@ -134,3 +134,21 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
+7.	dispensing_unit(in casandra)  
+
+|SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE      |
+|-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
+|0	|sno	|Int(15)	|NO	|Primary key	|  
+|1	|msgType	|Varchar(20)	|NO	|a	|COMM | 
+|2	|version	|Varchar(10)	|YES	|b	|V1.8 | 
+|3	|lat	|Varchar(30)	|YES	|d	|19.05466N | 
+|4	|lng	|Varchar(30)	|YES	|e	|72.92502E|  
+|5	|serverDatetime	|datetime	|NO	|g	|yyyy-mm-dd hh:mm:ss | 
+|6	|deviceDatetime	|datetime	|NO	|h	|yyyy-mm-dd hh:mm:ss | 
+|7	|milkQty	|Varchar(11)	|YES	|i	|11.09|  
+|8	|milkAmtPaid	|Varchar(11)	|YES	|j	|222 | 
+|9	|modeRequestType	|Varchar(11)	|YES	|o	|Cash or coin or rfid | 
+|10	|milkDensity	|Varchar(11)	|YES	|f	|1.07 | 
+|11	|status	|Varchar(1)	|YES	st	|1 | 
+|12	|milkRate	|Varchar(11)	|YES	|mr	|23.98 | 
+
