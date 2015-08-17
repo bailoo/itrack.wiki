@@ -4,7 +4,7 @@ Database table name must be in p-ruler because project in cakephp and its policy
 
 
 
-(1.) filling_unit_regulars (**on Casanadra**)  
+(1.) FillingUnitRegulars (**on Casanadra**)  
   
 |SL	|FIELD_NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE                 |  
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:----------------------:|  
@@ -30,7 +30,7 @@ Database table name must be in p-ruler because project in cakephp and its policy
 
 
 
-(2.) filling_unit_alarms (**on mysql**)   
+(2.) FillingUnitAlarms (**on mysql**)   
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE            |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-----------------:|  
@@ -42,33 +42,17 @@ Database table name must be in p-ruler because project in cakephp and its policy
 |5	|serverDatetime	|datetime	|NO	|g	|yyyy-mm-dd hh:mm:ss  |
 |6	|deviceDatetime	|datetime	|NO	|h	|-Do-  |
 |7	|alarmType	|Varchar(2)	|NO	|m	|0 or 1 or 2 or 3 or 4 or 5 or 6  |
-|8	|alarmRemarks	|Varchar(50)	|YES	|n	|29.2 qty or 208.09 specified  |
-|9	|chemicalLevel	|rchar(11)	|YES	|cl	|3   |
-|10	|chemicalQty	|Varchar(11)	|YES	|cq	|3.9  |
+|8      |milkqty	|Varchar(11)    |YES    |i      |29.2  |
+|9	|authOpen	|Varchar(1)	|YES	|p	|0 or 1 or blank  |
+|10	|alarmRemarks	|Varchar(50)	|YES	|n	|29.2 qty or 208.09 specified  |
+|11	|chemicalLevel	|Varchar(11)	|YES	|cl	|3   |
+|12	|chemicalQty	|Varchar(11)	|YES	|cq	|3.9  |
 
 Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2),milk_filling(3) ,adultration(4),adultration2(5)  
 
-(3.) filling_unit_values (**on mysql**)  
-
-|SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE              |
-|-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------------:|  
-|0	|sno	|Int(15)	|NO	|Primary key|	  
-|1	|msgType	|Varchar(20)	|NO	|a	|COMM  | 
-|2	|version	|Varchar(10)	|YES	|b	|V1.8  |  
-|3	|lat	|Varchar(30)	|YES	|d	|19.05466N | 
-|4	|lng	|Varchar(30)	|YES	|e	|72.92502E | 
-|5	|serverDatetime	|datetime	|NO	|g	|yyyy-mm-dd hh:mm:ss|  
-|6	|deviceDatetime	|datetime	|NO	|h	|-Do-  |
-|7	|alarmType	|Varchar(2)	|NO	|m	|0 or 1 or 2 or 3 or 4 or 5 or 6 | 
-|8	|milkqty	|Varchar(11)	|YES	|i	|29.2  |
-|9	|authOpen	|Varchar(1)	|YES	|p	|0 or 1 or blank  |
-|10	|chemicalLevel	|Varchar(11)	|YES	|cl	|3  |
-|11	|chemicalQty	|Varchar(11)	|YES	|cq	|3.9 | 
-
-Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), milk_filling(3),adultration(4),adultration2(5)  
 
 
-(4.) filling_unit_milk_fillings (**on mysql**)  
+(3.) FillingUnitMilkFillings (**on mysql**)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE        |  
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|
@@ -93,7 +77,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
-(5.) filling_unit_adultrations(**in mysql**)  
+(4.) FillingUnitAdultrations (**in mysql**)  
 
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE |
@@ -121,7 +105,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
    Adultration type=5  for adultration is more than 5  and above liter  
 
 
-(6.) filling_unit_cip_cleaning(**in mysql**)  
+(5.) FillingUnitCipCleanings (**in mysql**)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  | 
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -138,7 +122,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 
 
-(7.) dispensing_unit(**in casandra**)  
+(6.) DispensingUnits (**in casandra**)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE      |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -156,7 +140,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 |11	|status	|Varchar(1)	|YES	st	|1 | 
 |12	|milkRate	|Varchar(11)	|YES	|mr	|23.98 |   
 
-(8.) mode_unit(**in casandra**)  
+(7.) ModeUnits (**in casandra**)  
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  |
 |-------|:-------------:|:-------------:|:-----:|:-------------:|:-------------:| 
@@ -174,7 +158,7 @@ Above table is common for low milk(0),cip_hold(6),door_open(1),door_close(2), mi
 
 This common table  for coin_unit,rfid_unit,remote_unit  
 
-(9.) error_log (**in casandra**)  
+(8.) ErrorLogs (**in casandra**)  
 
 
 |SL	|FIELD _NAME	|DATA_TYPE	|NULL	|ABREVIATION	|EXAMPLE  |
