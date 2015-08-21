@@ -6,6 +6,9 @@ http://parasmani.adititracking.com/track/basic_tracking_data.php?show_stopped=tr
 ### 2.NOVIRETECH (REST API) :  
 http://webservice.noviretechnologies.com/ws3/rest/controller/services/%7Bmethod:%22ref_RealTimeDataFetch%22,username:%22raman_itc%22,password:%22novire1308%22%7D/%7Bfrom_dateTime:%2209072015163000%22,to_dateTime:%2209072015163400%22%7D  
 
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/{method:"ref_RealTimeDataFetch",username:"esquire_user",password:"welcome"}/{from_dateTime:"29072015103100",to_dateTime:"29072015104100",vehicles:"'HR56A5795','HR56A5791','HR56A5793'"}    
+
+
 ### 3. NEW WAVES (REST API) :  
 http://fleetradar24x7.com/android/triplogtpt.php?imei=861001005344862&sdt=2015-07-24%2022:30:00&edt=2015-07-27%2009:54:26  
 
