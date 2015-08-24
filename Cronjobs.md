@@ -1,3 +1,7 @@
+### RESTART CRON  
+sudo service cron restart  
+
+
 COMMAND -
 ========
 crontab -e
