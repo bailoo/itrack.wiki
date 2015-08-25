@@ -30,35 +30,38 @@ Following are the Structure of Table:
 1. email_log  
 
 CREATE TABLE IF NOT EXISTS `email_log` (
-`sno` int(11) NOT NULL,
+  `sno` int(11) NOT NULL,
   `account_id` int(11) NOT NULL,
   `email` varchar(300) DEFAULT NULL,
+  `vehicle_name` varchar(30) DEFAULT NULL,
+  `imei_no` varchar(30) DEFAULT NULL,
   `message` varchar(500) DEFAULT NULL,
   `message_type` varchar(30) DEFAULT NULL,
-  `status` int(1) NOT NULL,
+  `person_name` varchar(50) DEFAULT NULL,
+  `status` int(1) NOT NULL, 
   `remarks` varchar(50) DEFAULT NULL,
   `create_date` datetime DEFAULT NULL,
   `create_id` int(11) DEFAULT NULL,
-  `edit_date` datetime DEFAULT NULL,
-  `edit_id` int(11) DEFAULT NULL,
+  `sts` datetime DEFAULT NULL,
   `send_date` datetime DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;  
 
 
 2. sms_log   
 
-
 CREATE TABLE IF NOT EXISTS `sms_log` (
-`sno` int(11) NOT NULL,
+  `sno` int(11) NOT NULL,
   `account_id` int(11) NOT NULL,
+  `vehicle_name` varchar(30) DEFAULT NULL,
+  `imei_no` varchar(30) DEFAULT NULL,
   `ph_no` varchar(300) DEFAULT NULL,
+  `person_name` varchar(50) DEFAULT NULL,
   `message` varchar(500) DEFAULT NULL,
   `message_type` varchar(30) DEFAULT NULL,
   `status` int(1) NOT NULL,
   `remarks` varchar(50) DEFAULT NULL,
   `create_date` datetime DEFAULT NULL,
   `create_id` int(11) DEFAULT NULL,
-  `edit_date` datetime DEFAULT NULL,
-  `edit_id` int(11) DEFAULT NULL,
-  `send_date` datetime DEFAULT NULL
+  `sts` datetime DEFAULT NULL,
+  `send_date` datetime DEFAULT NULL 
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;  
