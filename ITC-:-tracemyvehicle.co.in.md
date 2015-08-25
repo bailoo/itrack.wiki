@@ -32,6 +32,7 @@ Following are the Structure of Table:
 CREATE TABLE IF NOT EXISTS `email_log` (
   `sno` int(11) NOT NULL,
   `account_id` int(11) NOT NULL,
+`subject` varchar(100) DEFAULT NULL,
   `email` varchar(300) DEFAULT NULL,
   `vehicle_name` varchar(30) DEFAULT NULL,
   `imei_no` varchar(30) DEFAULT NULL,
@@ -46,6 +47,13 @@ CREATE TABLE IF NOT EXISTS `email_log` (
   `send_date` datetime DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;  
 
+ALTER TABLE `email_log`
+ ADD PRIMARY KEY (`sno`);  
+
+
+ALTER TABLE `email_log` CHANGE `sno` `sno` INT(11) NOT NULL AUTO_INCREMENT;
+
+  
 
 2. sms_log   
 
@@ -64,4 +72,9 @@ CREATE TABLE IF NOT EXISTS `sms_log` (
   `create_date` datetime DEFAULT NULL,
   `create_id` int(11) DEFAULT NULL,
   `send_date` datetime DEFAULT NULL 
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;  
+) ENGINE=InnoDB DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ; 
+
+ALTER TABLE `sms_log`
+ ADD PRIMARY KEY (`sno`);  
+ 
+ALTER TABLE `email_log` CHANGE `sno` `sno` INT(11) NOT NULL AUTO_INCREMENT;  
