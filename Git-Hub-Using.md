@@ -14,3 +14,4 @@ sudo git pull
 
 ### APPLICATION CONFIGURATION  
 sudo mkdir vts  
+sudo ln -s /mnt/itrack/beta beta  
