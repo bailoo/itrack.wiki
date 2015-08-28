@@ -2,9 +2,12 @@ IP: 52.6.227.60
 
 #INSTALLATION
 
-Put ~/.bashrc
+Put given line in ~/.bashrc
 
-export VISUAL=vi
+export VISUAL=vi  
+Run below command on shell  
+source ~/.bashrc  
+  
 
 sudo apt-get install php5    
 sudo apt-get install php5-mysql php5-gd  
