@@ -1,3 +1,10 @@
+### ENABLE CRONTAB -E    
+Put given line in ~/.bashrc
+
+export VISUAL=vi
+Run below command on shell
+source ~/.bashrc 
+
 ### RESTART CRON  
 sudo service cron restart  
 
