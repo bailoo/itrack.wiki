@@ -7,6 +7,7 @@ Put given line in ~/.bashrc
 export VISUAL=vi  
 Run below command on shell  
 source ~/.bashrc  
+
   
 
 sudo apt-get install php5    
