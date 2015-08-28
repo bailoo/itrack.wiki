@@ -17,3 +17,8 @@ sudo apt-get install php5-curl
 sudo rm /etc/localtime
 
 sudo ln -s /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
+
+### INSTALL GIT  
+sudo apt-get update  
+sudo apt-get install git  
+
