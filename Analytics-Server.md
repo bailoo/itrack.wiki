@@ -22,3 +22,8 @@ sudo ln -s /usr/share/zoneinfo/Asia/Kolkata /etc/localtime
 sudo apt-get update  
 sudo apt-get install git  
 
+Copy Library from other server -
+sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
+sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
+
+
