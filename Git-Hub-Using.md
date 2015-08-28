@@ -12,3 +12,5 @@ sudo git add
 sudo git commit  
 sudo git pull  
 
+### APPLICATION CONFIGURATION  
+sudo mkdir vts  
