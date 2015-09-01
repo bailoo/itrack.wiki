@@ -1,7 +1,7 @@
 ### IP Address : Analytics Server  
 54.175.45.115
 
-### IP ADDRESS -US-East :   
+### IP ADDRESS -Web Application Server -US-East :   
 52.3.186.189
   
 ### IP ADDRESS -SINGAPUR :   
