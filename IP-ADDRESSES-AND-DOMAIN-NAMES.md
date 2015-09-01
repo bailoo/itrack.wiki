@@ -1,5 +1,5 @@
 ### IP Address : Analytics Server  
-54.175.45.115
+52.6.227.60
 
 ### IP ADDRESS -Web Application Server -US-East :   
 52.3.186.189
