@@ -1,3 +1,6 @@
+### IP Address : ITC Server  
+54.173.147.85 
+
 ### IP Address : Analytics Server  
 52.6.227.60
 
