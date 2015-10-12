@@ -8,4 +8,4 @@ sudo apt-get install oracle-java7-installer
 sudo apt-get install htop   
 
 
-IP2 : 254.172.73.252
+IP2 : 54.172.73.252
