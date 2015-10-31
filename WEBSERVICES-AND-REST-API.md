@@ -49,3 +49,22 @@ http://118.67.240.88:5009/Service.asmx
 |   5 | noviretech | 2015-08-06 00:00:00 |  
 |   6 | sqs        | 2015-08-06 00:00:00 |  
 +-----+------------+---------------------+  
+
+
+### GROUP10  
+https://findyourvehicle.in/TrackSys/getLiveDatas?userName=jsm&imei=358266018046974,359011033582416,359011033507801,359853005714497,359853007014011,359011030596393,359011032127643,358266018793773,358266018817556,359011033582580,359011033580022,359011031760592,358266018785860,359853007016271  
+
+
+### NOVIRETECH -JAGJEET MARKETING  
+
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/ 
+{method:"ref_RealTimeDataFetch",username:"jagjeet_user",password:"welcome"}/ 
+{from_dateTime:"15102015171100",to_dateTime:"15102015172100",vehicles:"'KA53A3476','KA53A3477'"}     
+
+
+### NOVIRETECH -Unique Clearing  
+
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/ 
+{method:"ref_RealTimeDataFetch",username:"unique_user",password:"welcome"}/ 
+{from_dateTime:"15102015172500",to_dateTime:"15102015173500",vehicles:"'NL01L0014','NL01L0017'"}    
+
