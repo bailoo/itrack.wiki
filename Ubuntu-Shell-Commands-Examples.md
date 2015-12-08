@@ -54,3 +54,9 @@ $ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
 
 ### Ubuntu cron example  
 http://tecadmin.net/crontab-in-linux-with-20-examples-of-cron-schedule/  
+
+
+#### UBUNTU LOCAL SERVER DETAIL  
+RESET PASSWD  
+mount -rw -o remount /  
+pass : iespl@ubuntu  
