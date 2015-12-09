@@ -66,3 +66,6 @@ sudo fdisk -l
 sudo mkdir mount_name  
 sudo mount -t auto -v /dev/sbd1 /mnt/mount_name  
 
+##### INSTALL GIT    
+sudo apt-get update  
+sudo apt-get install git  
