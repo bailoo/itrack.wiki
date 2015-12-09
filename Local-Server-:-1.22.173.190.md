@@ -1,5 +1,18 @@
 ### UBUNTU COMMANDS  
 
+#### UBUNTU LOCAL SERVER DETAIL  
+RESET PASSWD  
+mount -rw -o remount /  
+pass : iespl@ubuntu  
+
+##### MOUNTING PROCESS  
+sudo fdisk -l  
+sudo mkdir mount_name  
+sudo mount -t auto -v /dev/sbd1 /mnt/mount_name  
+
+##### INSTALL GIT    
+sudo apt-get update  
+sudo apt-get install git  
 
 
 ### Clone repository
@@ -15,4 +28,61 @@ sudo git pull
 git rm -r --cached FolderName  
 git commit -m "Removed folder from repository"  
 git push origin taseen   
+
+### Set Key permission to private  
+sudo chmod 400 key.pem  
+
+### GIT help  
+git help -a
+
+### SCP source to destination server (with Password)     
+scp -r vts_2015_07_29.tar.gz root@122.15.24.182:/media/IESPL_BCKP1/    
+
+### SCP source to destination server (with Key)     
+scp -i VTSKey.pem -r vts_2015_07_29.tar.gz root@122.15.24.182:/media/IESPL_BCKP1/    
+
+### Alternate copy command  
+rsync -avz source root@ip:/    
+
+### FIND LARGEST DIRECTORY IN TREE
+du -a | sort -rn | head
+
+du -ah | sort -hr | head			//HUMAN READABLE
+
+
+### INSTALL SCP  
+yum -y install openssh-clients  
+
+## EX: OUTPUT MYSQL QUERY TO CSV    
+SELECT lorry_no,vehicle_no,tanker_type,email,mobile,qty_kg,fat_percentage,snf_percentage,fat_kg,create_id,create_date, edit_id,edit_date,unload_accept_time,close_time,system_time from invoice_mdrm where close_time ='0000-00-00 00:00:00' order by sno desc INTO OUTFILE 'rawmilk_closed_invoices.csv' FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n';  
+
+## CHANGE MYSQL PASSWORD
+1) Login to the MySQL server, type the following command at the shell prompt:  
+$ mysql -u root -p  
+
+2) Use the mysql database (type commands at the mysql> prompt):  
+mysql> use mysql;  
+
+3) Change password for a user:  
+mysql> update user set password=PASSWORD("newpass") where User='ENTER-USER-NAME-HERE';  
+
+4) Reload privileges:  
+mysql> flush privileges;  
+mysql> quit  
+(URL : https://www.howtoforge.com/setting-changing-resetting-mysql-root-passwords )
+
+### Enable byobu  
+byobu -enable
+
+### Disable byobu
+dbyobu -disable  
+
+### CLEAR CACHE  
+$ sudo sh -c 'echo 1 >/proc/sys/vm/drop_caches'  
+$ sudo sh -c 'echo 2 >/proc/sys/vm/drop_caches'  
+$ sudo sh -c 'echo 3 >/proc/sys/vm/drop_caches'  
+$ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches  
+
+### Ubuntu cron example  
+http://tecadmin.net/crontab-in-linux-with-20-examples-of-cron-schedule/  
 
