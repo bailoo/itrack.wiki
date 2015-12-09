@@ -60,3 +60,9 @@ http://tecadmin.net/crontab-in-linux-with-20-examples-of-cron-schedule/
 RESET PASSWD  
 mount -rw -o remount /  
 pass : iespl@ubuntu  
+
+##### MOUNTING PROCESS  
+sudo fdisk -l  
+sudo mkdir mount_name  
+sudo mount -t auto -v /dev/sbd1 /mnt/mount_name  
+
