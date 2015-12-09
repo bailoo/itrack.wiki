@@ -87,4 +87,4 @@ $ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
 http://tecadmin.net/crontab-in-linux-with-20-examples-of-cron-schedule/  
 
 ##### KEY-BASED LOGIN UBUNTU  
-http://linoxide.com/ubuntu-how-to/setup-passwordless-ssh-logon-ubuntu-14-04/
+http://linoxide.com/ubuntu-how-to/setup-passwordless-ssh-logon-ubuntu-14-04/  
