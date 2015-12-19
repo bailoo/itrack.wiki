@@ -10,6 +10,11 @@ sudo fdisk -l
 sudo mkdir mount_name  
 sudo mount -t auto -v /dev/sbd1 /mnt/mount_name  
 
+##### SAVE IN fstab  
+  df -T : to get information of file system with extension  
+  open  vi in /etc/fstab  
+  add line /dev/sdb2 /mnt/volume2 ext4  0 2  
+    
 ##### INSTALL GIT    
 sudo apt-get update  
 sudo apt-get install git  
