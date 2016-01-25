@@ -1,3 +1,5 @@
+netstat -ntlp | grep LISTEN  
+
 ### Set Key permission to private  
 sudo chmod 400 key.pem  
 
