@@ -2,7 +2,7 @@
 Put given line in ~/.bashrc
 
 export VISUAL=vi
-Run below command on shell
+Run below command on shell  
 source ~/.bashrc 
 
 ### RESTART CRON  
