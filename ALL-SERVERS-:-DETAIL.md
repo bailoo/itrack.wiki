@@ -12,6 +12,13 @@ Processes : ITC web services, php motherdairy reports
 IP1: 52.20.25.249   
 Domain : www.itrackrtd.com  
 Processes: ALL VTS listeners  
+Listener types - 
+A).  
+B).  
+C).  
+D).  
+E).  
+F).  
 
 ### 4.Listener server-2  
 IP2 : 54.172.73.252   
