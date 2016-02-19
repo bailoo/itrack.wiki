@@ -1,1 +1,45 @@
--- pending
+### 1.Web Application server  
+IP: 52.3.186.189  
+Process : Main VTS - www.itracksolution.com  
+
+### 2.Analytics server       
+IP: 52.6.227.60  
+www.itrackanalytics.co.in  
+
+Processes : ITC web services, php motherdairy reports  
+
+### 3.Listener servers  
+IP1: 52.20.25.249  
+Domain : www.itrackrtd.com  
+Processes: ALL VTS listeners  
+
+### 4.IP2 : 54.172.73.252  
+Domain : www.itrackrtd2.co.in  
+Processes: ALL VTS and ITC listeners + ITC DD30  
+
+### 5.HDFC Server  
+IP: 54.172.21.127  
+Processes :   
+ITC web : www.trackmyvehicle.co.in  
+ITC background services -dfg,fs,rr  
+hdfc_beta : www.gaaditracker.com  
+spm  
+ecodrivesolution.co.in  
+
+
+### 6.Go4 server  
+IP: 111.118.182.147  
+Processes : www.itracksolution.co.in  
+www.tracemyvehicle.co.in  
+
+
+### 7.Test Server  
+IP : 54.175.239.41  
+Processes: ecodrivesolution.com (MyTransporter)  
+CUGL  
+
+### 8.Local server  
+IP: 1.22.173.190  
+Processes: webservices: ride share  
+webservices: my_transporter  
+
