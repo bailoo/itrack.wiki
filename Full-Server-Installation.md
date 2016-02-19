@@ -1,29 +1,29 @@
-Install Apache2
-sudo apt-get install apache2
-sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/mynewsite.conf
-Enable :
-sudo a2ensite mynewsite
-sudo service apache2 restart
-Disable :
-sudo a2dissite mynewsite
-sudo service apache2 restart
-
-sudo apt-get install libapache2-mod-auth-mysql
-Enable Auth:
-sudo a2enmod auth_mysql
-sudo service apache2 restart
-Disable Auth:
-sudo a2dismod auth_mysql
-sudo service apache2 restart
-
-HTTPS Conf
-sudo a2enmod ssl
-sudo a2ensite default-ssl  
+Install Apache2  
+sudo apt-get install apache2  
+sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/mynewsite.conf  
+Enable :  
+sudo a2ensite mynewsite  
+sudo service apache2 restart  
+Disable :  
+sudo a2dissite mynewsite  
 sudo service apache2 restart  
 
-Install java  
-sudo add-apt-repository ppa:webupd8team/java  
-sudo apt-get update  
+sudo apt-get install libapache2-mod-auth-mysql  
+Enable Auth:  
+sudo a2enmod auth_mysql  
+sudo service apache2 restart  
+Disable Auth:  
+sudo a2dismod auth_mysql  
+sudo service apache2 restart  
+
+HTTPS Conf  
+sudo a2enmod ssl  
+sudo a2ensite default-ssl    
+sudo service apache2 restart   
+
+Install java    
+sudo add-apt-repository ppa:webupd8team/java    
+sudo apt-get update    
 sudo apt-get install oracle-java7-installer  
 sudo apt-get install htop  
 
