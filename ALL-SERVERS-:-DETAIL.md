@@ -8,12 +8,13 @@ www.itrackanalytics.co.in
 
 Processes : ITC web services, php motherdairy reports  
 
-### 3.Listener servers  
-IP1: 52.20.25.249  
+### 3.Listener server-1  
+IP1: 52.20.25.249   
 Domain : www.itrackrtd.com  
 Processes: ALL VTS listeners  
 
-### 4.IP2 : 54.172.73.252  
+### 4.Listener server-2  
+IP2 : 54.172.73.252   
 Domain : www.itrackrtd2.co.in  
 Processes: ALL VTS and ITC listeners + ITC DD30  
 
