@@ -23,6 +23,7 @@ E).AWSDataListener5_Hdfc_OkResp8011
 IP2 : 54.172.73.252   
 Domain : www.itrackrtd2.co.in  
 Processes: ALL VTS and ITC listeners + ITC DD30  
+AWSDataListener_Etrans (6000,6001,6003,6004,6005,6006)  
 
 ### 5.HDFC Server  
 IP: 54.172.21.127  
