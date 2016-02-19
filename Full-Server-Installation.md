@@ -50,3 +50,11 @@ sudo apt-get install git
 Copy Library from other server -  
 sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
 sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
+
+
+Remove lock file : unfinished installation  
+sudo rm /var/lib/apt/lists/lock  
+sudo rm /var/cache/apt/archives/lock  
+ps aux | grep apt  
+kill -9 processnumber  
+
