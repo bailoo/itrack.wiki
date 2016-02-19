@@ -1,0 +1,52 @@
+Install Apache2
+sudo apt-get install apache2
+sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/mynewsite.conf
+Enable :
+sudo a2ensite mynewsite
+sudo service apache2 restart
+Disable :
+sudo a2dissite mynewsite
+sudo service apache2 restart
+
+sudo apt-get install libapache2-mod-auth-mysql
+Enable Auth:
+sudo a2enmod auth_mysql
+sudo service apache2 restart
+Disable Auth:
+sudo a2dismod auth_mysql
+sudo service apache2 restart
+
+HTTPS Conf
+sudo a2enmod ssl
+sudo a2ensite default-ssl  
+sudo service apache2 restart  
+
+Install java  
+sudo add-apt-repository ppa:webupd8team/java  
+sudo apt-get update  
+sudo apt-get install oracle-java7-installer  
+sudo apt-get install htop  
+
+Put given line in ~/.bashrc  
+
+export VISUAL=vi  
+Run below command on shell  
+source ~/.bashrc  
+
+sudo apt-get install php5  
+sudo apt-get install php5-mysql php5-gd  
+sudo apt-get install mysql-client  
+sudo apt-get install php5-curl  
+
+Change TimeZone :  
+sudo rm /etc/localtime  
+
+sudo ln -s /usr/share/zoneinfo/Asia/Kolkata /etc/localtime  
+
+Install GIT  
+sudo apt-get update  
+sudo apt-get install git  
+
+Copy Library from other server -  
+sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
+sudo scp -i key -r mail_api ubuntu@52.6.227.60:/mnt/upload/  
