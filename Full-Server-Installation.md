@@ -3,6 +3,7 @@ sudo apt-get install apache2
 sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/mynewsite.conf  
 Enable :  
 sudo a2ensite mynewsite  
+sudo a2enmod rewrite  
 sudo service apache2 restart  
 Disable :  
 sudo a2dissite mynewsite  
