@@ -13,9 +13,9 @@ IP1: 52.20.25.249
 Domain : www.itrackrtd.com  
 Processes: ALL VTS listeners  
 Listener types -   
-A).AWSDataListener1_normal  ( )      
+A).AWSDataListener1_normal  (8001,8002,8003,8004,8005,8006,8007,8008,8009,8010)      
 B).AWSDataListener2_okResp  (9001,9002,9003,9004,9005,9006,9007,9008,9009,9010)    
-C).AWSDataListener3_nauitcalMiles  (  )      
+C).AWSDataListener3_nauitcalMiles  (8012,8013,8014,8015)      
 D).AWSDataListener4_10011_person (1011)       
 E).AWSDataListener5_Hdfc_OkResp8011 (8011)     
 
