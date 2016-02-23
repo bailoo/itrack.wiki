@@ -51,3 +51,5 @@ IP: 1.22.173.190
 Processes: webservices: ride share  
 webservices: my_transporter  
 
+### CCE SERVER  
+52.90.92.92  
