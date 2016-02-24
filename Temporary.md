@@ -1,3 +1,7 @@
+### LOG ALERT DETAIL
+ID : logalert14@gmail.com  
+Pass: log123414  
+
 http://api.wpdvlpr.com/trunclastlog/lastloginMySQL  
 
 Analytical -115 server  
