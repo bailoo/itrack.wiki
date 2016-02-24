@@ -94,3 +94,6 @@ General Commands
 
 ### FILE TRANSFER FROM WINDOWS TO LINUX  
 pscp -i useast.ppk abc.txt ubuntu@52.90.92.92:/mnt/upload  
+
+### UNRAR in linux  
+apt-get install unrar  
