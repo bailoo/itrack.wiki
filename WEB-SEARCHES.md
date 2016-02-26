@@ -32,3 +32,6 @@ http://stackoverflow.com/questions/12871516/can-we-use-the-same-api-that-google-
 tar -zxvf 2014-11-10.tar.gz var/xml_unsorted_original_data/2014-11-10/356128051002995.xml
 
 https://jqueryui.com/datepicker/  
+
+http://www.freezecoders.com/2013/03/google-like-auto-suggest-search-using-php-ajax.html  
+
