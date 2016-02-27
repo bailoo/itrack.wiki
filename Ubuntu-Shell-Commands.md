@@ -100,3 +100,6 @@ apt-get install unrar
 
 ### GREP COMMAND  
 grep -r "connection_db" .  
+
+//### DELETE BIG Temporary File size
+find . -maxdepth 1 -name '*.pdf' -delete  
