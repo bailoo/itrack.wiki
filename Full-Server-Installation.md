@@ -43,6 +43,13 @@ export VISUAL=vi
 Run below command on shell  
 source ~/.bashrc  
 
+IF needed : timezone in UTC and is not set  
+sudo dpkg-reconfigure tzdata  
+vim ~/.bashrc  
+export TZ=UTC  
+source ~/.bashrc  
+
+
 sudo apt-get install php5    
 sudo apt-get install php5-mysql php5-gd    
 sudo apt-get install mysql-client  
