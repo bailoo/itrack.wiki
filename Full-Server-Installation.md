@@ -1,4 +1,6 @@
 Install Apache2  
+sudo apt-get update  
+sudo apt-get upgrade  
 sudo apt-get install apache2  
 sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/mynewsite.conf  
 Enable :  
