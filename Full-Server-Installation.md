@@ -1,4 +1,4 @@
-Install Apache2  
+### Install Apache2  
 sudo apt-get update  
 sudo apt-get upgrade  
 sudo apt-get install apache2  
@@ -24,7 +24,7 @@ sudo a2enmod ssl
 sudo a2ensite default-ssl    
 sudo service apache2 restart   
 
-Install java    
+### Install java     
 sudo add-apt-repository ppa:webupd8team/java    
 sudo apt-get update    
 sudo apt-get install oracle-java7-installer  
@@ -47,7 +47,7 @@ sudo rm /etc/localtime
 
 sudo ln -s /usr/share/zoneinfo/Asia/Kolkata /etc/localtime  
 
-Install GIT  
+### Install GIT    
 sudo apt-get update  
 sudo apt-get install git  
 
@@ -62,3 +62,9 @@ sudo rm /var/cache/apt/archives/lock
 ps aux | grep apt  
 kill -9 processnumber  
 
+### INSTALL PYTHON  
+sudo apt-get install build-essential checkinstall  
+sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev  
+sudo add-apt-repository ppa:fkrull/deadsnakes  
+sudo apt-get update  
+sudo apt-get install python2.7  
