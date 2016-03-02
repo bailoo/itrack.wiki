@@ -6,3 +6,6 @@ Select an editor.  To change later, run 'select-editor'.
   3. /usr/bin/vim.tiny  
  
 Choose 1-3 [1]: 2  
+
+
+http://stackoverflow.com/questions/16807876/shell-script-execution-check-if-it-is-already-running-or-not  
