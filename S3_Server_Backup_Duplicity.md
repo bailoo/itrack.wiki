@@ -2,3 +2,6 @@ sudo apt-get install duplicity
 sudo apt-get install ncftp  
 sudo apt-get install s3cmd  
 s3cmd --configure  
+
+https://thomassileo.name/blog/2012/07/19/ubuntu-slash-debian-encrypted-incremental-backups-with-duplicity-on-amazon-s3/  
+
