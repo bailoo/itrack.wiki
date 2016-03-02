@@ -51,6 +51,10 @@ IP: 1.22.173.190
 Processes: webservices: ride share  
 webservices: my_transporter  
 
-### CCE SERVER  
-52.90.92.92  
-ingencce.com  
+### 9. CCE SERVER  
+IP : 52.90.92.92  
+DOMAIN : ingencce.com  
+
+### 10. WEATHER FORECASTING SERVER  
+IP : 54.174.222.143  
+
