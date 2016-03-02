@@ -11,5 +11,8 @@ https://gist.github.com/janikvonrotz/9410478
 
 http://www.problogdesign.com/how-to/automatic-amazon-s3-backups-on-ubuntu-debian/  
 
+http://www.cenolan.com/2008/12/how-to-incremental-daily-backups-amazon-s3-duplicity/  
+
+
   
 
