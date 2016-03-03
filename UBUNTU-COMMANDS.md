@@ -101,13 +101,13 @@ apt-get install unrar
 ### GREP COMMAND  
 grep -r "connection_db" .  
 
-//### DELETE BIG Temporary File size
+### DELETE 
+BIG Temporary File size -     
 find . -maxdepth 1 -name '*.pdf' -delete  
 
-//### FIND 
-Find all JPG anywhere in system  
+### FIND 
+Find all JPG anywhere in system  -  
 find / -name "*jpg"  
 
 Find any pdf files, regardless of case, in either Documents or Downloads:  
 find Documents/ Downloads/ -iname "*pdf"  
-
