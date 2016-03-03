@@ -1,4 +1,8 @@
 ### DUPLICITY  
+Steps :    
+1.install duplicity  
+2.install S3cmd  
+   
 sudo apt-get install duplicity  
 sudo apt-get install ncftp  
 sudo apt-get install s3cmd  
