@@ -15,3 +15,32 @@ SELECT vehicle.vehicle_name,vehicle_assignment.create_date, vehicle_assignment.e
 
 ### CASSANDRA PREPARED STATEMENT  
 https://datastax.github.io/python-driver/api/cassandra/cluster.html  
+
+### JOIN AND GROUP BY QUERIES  
+SELECT * FROM my_transporters  
+LEFT JOIN transporter_vehicles ON  
+
+my_transporters.account_id=transporter_vehicles.account_id AND transporter_vehicles.capacity > 40 AND  
+transporter_vehicles.regrigerated_nonregrigerated='0' AND transporter_vehicles.close_open ='1'  
+
+INNER JOIN transporter_vehicle_route_assignment ON  
+transporter_vehicle_route_assignment.vehicle_id=transporter_vehicles.vehicle_id AND  transporter_vehicle_route_assignment.material_type_id = '8' AND  
+transporter_vehicle_route_assignment.from_city_id='2664' AND transporter_vehicle_route_assignment.to_city_id='715'  
+
+INNER JOIN vehicle_availabilities ON  
+vehicle_availabilities.vehicle_id = transporter_vehicle_route_assignment.vehicle_id AND vehicle_availabilities.status=1  
+
+INNER JOIN material_type ON  
+material_type.material_type_id = transporter_vehicle_route_assignment.material_type_id  
+
+INNER JOIN city ON  
+city.city_id = transporter_vehicle_route_assignment.from_city_id OR   
+city.city_id = transporter_vehicle_route_assignment.to_city_id  
+
+INNER JOIN state ON  
+state.state_id = city.state_id  
+
+INNER JOIN country ON  
+country.country_id = state.country_id  
+
+GROUP BY (my_transporters.account_id);  
