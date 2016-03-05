@@ -10,7 +10,7 @@ s3cmd --configure
 sudo apt-get install python-boto  
 sudo apt-get install python-cloudfiles  
 
-
+https://raim.codingfarm.de/blog/2015/03/12/backup-with-duply-to-amazon-s3-backendexception-no-connection-to-backend/  
 
 https://thomassileo.name/blog/2012/07/19/ubuntu-slash-debian-encrypted-incremental-backups-with-duplicity-on-amazon-s3/  
 
@@ -44,4 +44,3 @@ http://docs.ceph.com/docs/master/radosgw/s3/java/
 http://docs.aws.amazon.com/AWSToolkitEclipse/latest/ug/tke_java_apps.html
 
   
-
