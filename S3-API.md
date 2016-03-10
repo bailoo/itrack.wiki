@@ -34,4 +34,7 @@ true if file deleted, false if not deleted
 
 delDir(String S3Path,String S3Dirname)
 return type: boolean
-true if Dir deleted, false if not deleted
+true if Dir deleted, false if not deleted   
+
+
+http://fineuploader.com/demos.html  
