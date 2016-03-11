@@ -36,7 +36,7 @@ delDir(String S3Path,String S3Dirname)
 return type: boolean
 true if Dir deleted, false if not deleted   
 
-
+https://thiscouldbebetter.wordpress.com/2013/07/03/converting-a-file-to-a-base64-dataurl-in-javascript/  
 http://fineuploader.com/demos.html  
 http://www.tricksofit.com/2014/10/save-base64-encoded-image-to-file-using-php#.VuFcsOJ97cc  
 http://www.freeformatter.com/base64-encoder.html  
