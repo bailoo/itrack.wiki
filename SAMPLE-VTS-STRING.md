@@ -8,5 +8,84 @@ NORMAL:865733021569413:3.4ALF:1:2839.9060,N:07705.0606,E:186.9:0.0:040515:110237
 ET215ENSTT;111111;WB1234567891;244;20160202;11:15:33;00002;+21.693715;+078.391256;000.012;000.00;10;1;63950168;12.73;101000;2;0025#  
 
 
+### GPS PARAMETERS  
+VEHICLE TRACKING
 
+Full Data Parameters:
+
+a = Message Type
+b = Version	
+c = Fix
+d = Latitude	
+e = Longitude	
+f = Speed	
+g = Server Time	
+h = Device Time	
+i to p = IO’s (configurable)	
+q = Signal Strength	
+r = Supply Voltage
+ci= Cell ID
+ax = Acceleration -X Axis
+ay= Acceleration -Y Axis
+az= Acceleration -Z Axis
+mx= Maximum Acceleration -X Axis
+my= Maximum Acceleration -Y Axis
+mz= Maximum Acceleration -Z Axis
+bx= Maximum Braking -X Axis
+by= Maximum Braking -Y Axis
+bz= Maximum Braking -Z Axis
+
+Last Data Parameters:
+
+a = Message Type	
+b = Version	
+c = Fix	
+d = Latitude	
+e = Longitude	
+f = Speed	
+g = Server Time	
+h = Device Time	
+i to p = IO’s (configurable)	
+q = Signal Strength	
+r = Supply Voltage	
+s = Day Max Speed	
+t = Day Max Speed Time	
+u = Last Halt Time
+ci= Cell ID
+ax = Acceleration -X Axis
+ay= Acceleration -Y Axis
+az= Acceleration -Z Axis
+mx= Maximum Acceleration -X Axis
+my= Maximum Acceleration -Y Axis
+mz= Maximum Acceleration -Z Axis
+bx= Maximum Braking -X Axis
+by= Maximum Braking -Y Axis
+bz= Maximum Braking -Z Axis
+
+PERSON TRACKING
+(NOTE: In this case data is not coming from VTS devices but from mobile application)
+
+Full Data Parameters
+
+a = Message Type	
+b= Version	
+c =Fix	
+d = Latitude	
+e = Longitude	
+f = Speed (NA)	
+g = Server Time	
+h = Device Time	
+ab = cell id
+
+Last Seen Parameters:
+
+a = Message Type
+b= Version	
+c =Fix	
+d = Latitude	
+e = Longitude	
+f = Speed (NA)	
+g = Server Time	
+h = Device Time	
+ab = cell id
 
