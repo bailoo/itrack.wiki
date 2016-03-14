@@ -103,7 +103,8 @@ Header<T.0.1>:			ODT.0.1:
 IMEI,				860998022317550  
 Sys_mode,			2  
 No.ofBackup,		        1	  
-UTC_time, UTC Date,		080248.000 26122012  
+UTC_time,                       080248.000  
+UTC Date,		        26122012   
 GPS_signal,			105	  
 Lat,				N1714.3666  
 Long,				E07828.4209  
