@@ -15,8 +15,11 @@ mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p
 mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2015_08_07.sql  
 
 ### EXPORT MYSQL QUERY RESULT  
-mysql -uroot -ppassword --database=dbtest 
-  -e "select concat(field1,',',field2,',',field3) FROM tabletest" > tabletest.csv
+mysql -u HOST -p --database=dbtest 
+  -e "select concat(field1,',',field2,',',field3) FROM tabletest" > tabletest.csv  
+
+mysql -e "select * from myTable" -u myuser -pxxxxxxxxx mydatabase  
+
 
 ### IMPORT  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta  < transporter_chilling_plant_assignment.sql
