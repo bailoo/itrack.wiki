@@ -9,83 +9,83 @@ ET215ENSTT;111111;WB1234567891;244;20160202;11:15:33;00002;+21.693715;+078.39125
 
 
 ### GPS PARAMETERS  
-VEHICLE TRACKING
+VEHICLE TRACKING  
 
-Full Data Parameters:
+Full Data Parameters:  
 
-a = Message Type
-b = Version	
-c = Fix
-d = Latitude	
-e = Longitude	
-f = Speed	
-g = Server Time	
-h = Device Time	
-i to p = IO’s (configurable)	
-q = Signal Strength	
-r = Supply Voltage
-ci= Cell ID
-ax = Acceleration -X Axis
-ay= Acceleration -Y Axis
-az= Acceleration -Z Axis
-mx= Maximum Acceleration -X Axis
-my= Maximum Acceleration -Y Axis
-mz= Maximum Acceleration -Z Axis
-bx= Maximum Braking -X Axis
-by= Maximum Braking -Y Axis
-bz= Maximum Braking -Z Axis
+a = Message Type  
+b = Version  	
+c = Fix  
+d = Latitude	 
+e = Longitude  	
+f = Speed  	
+g = Server Time	  
+h = Device Time	  
+i to p = IO’s (configurable)  	
+q = Signal Strength  	 
+r = Supply Voltage  
+ci= Cell ID  
+ax = Acceleration -X Axis  
+ay= Acceleration -Y Axis  
+az= Acceleration -Z Axis  
+mx= Maximum Acceleration -X Axis  
+my= Maximum Acceleration -Y Axis  
+mz= Maximum Acceleration -Z Axis  
+bx= Maximum Braking -X Axis  
+by= Maximum Braking -Y Axis  
+bz= Maximum Braking -Z Axis  
 
-Last Data Parameters:
+Last Data Parameters:  
 
-a = Message Type	
-b = Version	
-c = Fix	
-d = Latitude	
-e = Longitude	
-f = Speed	
-g = Server Time	
-h = Device Time	
-i to p = IO’s (configurable)	
-q = Signal Strength	
-r = Supply Voltage	
-s = Day Max Speed	
-t = Day Max Speed Time	
-u = Last Halt Time
-ci= Cell ID
-ax = Acceleration -X Axis
-ay= Acceleration -Y Axis
-az= Acceleration -Z Axis
-mx= Maximum Acceleration -X Axis
-my= Maximum Acceleration -Y Axis
-mz= Maximum Acceleration -Z Axis
-bx= Maximum Braking -X Axis
-by= Maximum Braking -Y Axis
-bz= Maximum Braking -Z Axis
+a = Message Type  	
+b = Version	  
+c = Fix	  
+d = Latitude  	
+e = Longitude	  
+f = Speed	  
+g = Server Time	  
+h = Device Time	  
+i to p = IO’s (configurable)	  
+q = Signal Strength  	
+r = Supply Voltage  	
+s = Day Max Speed  	
+t = Day Max Speed Time	  
+u = Last Halt Time  
+ci= Cell ID  
+ax = Acceleration -X Axis  
+ay= Acceleration -Y Axis  
+az= Acceleration -Z Axis  
+mx= Maximum Acceleration -X Axis  
+my= Maximum Acceleration -Y Axis  
+mz= Maximum Acceleration -Z Axis  
+bx= Maximum Braking -X Axis  
+by= Maximum Braking -Y Axis  
+bz= Maximum Braking -Z Axis  
 
-PERSON TRACKING
-(NOTE: In this case data is not coming from VTS devices but from mobile application)
+PERSON TRACKING  
+(NOTE: In this case data is not coming from VTS devices but from mobile application)  
 
-Full Data Parameters
+Full Data Parameters  
 
-a = Message Type	
-b= Version	
-c =Fix	
-d = Latitude	
-e = Longitude	
-f = Speed (NA)	
-g = Server Time	
-h = Device Time	
-ab = cell id
+a = Message Type	  
+b= Version  	
+c =Fix	  
+d = Latitude	  
+e = Longitude	  
+f = Speed (NA)	  
+g = Server Time	  
+h = Device Time	  
+ab = cell id  
 
-Last Seen Parameters:
+Last Seen Parameters:  
 
-a = Message Type
-b= Version	
-c =Fix	
-d = Latitude	
-e = Longitude	
-f = Speed (NA)	
-g = Server Time	
-h = Device Time	
-ab = cell id
+a = Message Type  
+b= Version	 
+c =Fix	  
+d = Latitude	  
+e = Longitude	  
+f = Speed (NA)	  
+g = Server Time	  
+h = Device Time	  
+ab = cell id  
 
