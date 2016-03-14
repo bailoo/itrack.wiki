@@ -97,3 +97,24 @@ String fullData = "N;v1.45C;1;46.25148;39.86157;0.06;2;5;3;5;6;6;3;5;0;12.88;abc
 ### LAST DATA STRING  
 String lastSeenData = "N;v1.45C;1;26.25858;79.82557;0.06;2015-01-22@00:00:09;2;5;3;5;6;6;3;5;0;12.88;21;13:09:10;20:20:20;abcd;1;0;0;1;0;0;1;0;0";  
 
+
+###  BLACK BOX PARAMETERS  
+Header<T.0.1>:			ODT.0.1:  
+IMEI,				860998022317550  
+Sys_mode,			2  
+No.ofBackup,		        1	  
+UTC_time, UTC Date,		080248.000 26122012  
+GPS_signal,			105	  
+Lat,				N1714.3666  
+Long,				E07828.4209  
+Altitude,			618.2	  
+Speed,				000  
+Distance,			35.0	  
+GSM signal,			31  
+IO's				0111100  
+internal Battery,	        010	  	
+Vcc,				11.8  
+ADC lvl				002.0  
+Fuel Rod data,		        0000  
+Working hour Value,	        920	  	
+Sim CCID;			0  
