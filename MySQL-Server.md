@@ -19,6 +19,7 @@ mysql -u HOST -p --database=dbtest
   -e "select concat(field1,',',field2,',',field3) FROM tabletest" > tabletest.csv  
 
 mysql -e "select * from myTable" -u myuser -pxxxxxxxxx mydatabase  
+http://stackoverflow.com/questions/9536224/exporting-table-from-amazon-rds-into-a-csv-file  
 
 
 ### IMPORT  
