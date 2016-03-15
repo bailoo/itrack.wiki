@@ -3,6 +3,8 @@ http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
 
 http://serverfault.com/questions/703407/full-data-backup-to-amazon-s3  
 
+https://bugs.launchpad.net/duplicity/+bug/1278529  
+
 
 ### DUPLICITY  
 Steps :    
