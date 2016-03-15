@@ -1,3 +1,6 @@
+### S3 REGION  
+http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
+
 ### DUPLICITY  
 Steps :    
 1.install duplicity  
