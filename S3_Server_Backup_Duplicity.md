@@ -10,6 +10,8 @@ s3cmd --configure
 sudo apt-get install python-boto  
 sudo apt-get install python-cloudfiles  
 
+http://old.blog.phusion.nl/2013/11/11/duplicity-s3-easy-cheap-encrypted-automated-full-disk-backups-for-your-servers/  
+
 https://raim.codingfarm.de/blog/2015/03/12/backup-with-duply-to-amazon-s3-backendexception-no-connection-to-backend/ 
 
 http://askubuntu.com/questions/53980/how-to-delete-all-the-settings-for-deja-dup  
