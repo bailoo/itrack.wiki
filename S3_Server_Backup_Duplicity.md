@@ -1,5 +1,8 @@
 ### S3 REGION  
-http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
+http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region  
+
+http://serverfault.com/questions/703407/full-data-backup-to-amazon-s3  
+
 
 ### DUPLICITY  
 Steps :    
