@@ -1,3 +1,6 @@
+### UBUNTU VERSION   
+lsb_release -d  
+
 netstat -ntlp | grep LISTEN  
 
 ### Set Key permission to private  
