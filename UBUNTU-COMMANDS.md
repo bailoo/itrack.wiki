@@ -114,3 +114,14 @@ find / -name "*jpg"
 
 Find any pdf files, regardless of case, in either Documents or Downloads:  
 find Documents/ Downloads/ -iname "*pdf"  
+
+Commands to switch between buffers:  
+
+:bf            # Go to first file.  
+:bl            # Go to last file  
+:bn            # Go to next file.  
+:bp            # Go to previous file.  
+:bw            # Close file.     
+
+:sp     horizontal  
+:vsp    vertical  
