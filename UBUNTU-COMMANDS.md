@@ -115,6 +115,14 @@ find / -name "*jpg"
 Find any pdf files, regardless of case, in either Documents or Downloads:  
 find Documents/ Downloads/ -iname "*pdf"  
 
+### SPLITTING  
+vim -O fileA.txt fileB.txt  
+vim -O fileC.txt fileD.txt  
+There are also some keys you can use for splitting.  
+Ctrl-W s for horizontal splitting  
+Ctrl-W v for vertical splitting  
+Ctrl-W q to close one    
+
 Commands to switch between buffers:  
 
 :bf            # Go to first file.  
@@ -125,3 +133,6 @@ Commands to switch between buffers:
 
 :sp     horizontal  
 :vsp    vertical  
+
+:n -> Move to next file
+:N -> Move to previous file  
