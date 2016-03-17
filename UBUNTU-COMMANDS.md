@@ -118,6 +118,9 @@ find Documents/ Downloads/ -iname "*pdf"
 ### SPLITTING  
 vim -O fileA.txt fileB.txt  
 vim -O fileC.txt fileD.txt  
+
+CTRL+W (Tab Switching)  
+
 There are also some keys you can use for splitting.  
 Ctrl-W s for horizontal splitting  
 Ctrl-W v for vertical splitting  
