@@ -46,11 +46,11 @@ _Required Parameters_:
 'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';
 
 
-## 2. Login  
+## 3. Login  
+
+baseurl/rest_logins/login.json  
 
 _Required Parameters_:  
-
-
 
 'LoginId' = 'taseen';
 'LoginType'= '3';
@@ -60,8 +60,30 @@ _Required Parameters_:
 
             
   
+## 4. ForgetPassword 
 
+baseurl/rest_logins/loginPasswordForget.json  
+
+_Required Parameters_:  
              
+'LoginId' = 'taseen10';
+'LoginType' = '3';           
+'Email' = 'taseen@iembsys.com';
+
+## 5. UserPreference  
+
+baseurl/rest_manages/userPreference.json  
+
+_Required Parameters_:  
+
+'AccountID' = 'aWVzcGxAdWJ1bnR1XzEz';
+'Sex' = '2'; //1=>male,2=>female,3=>all
+'AgeLessThan30'= '1'; //1=>yes, 0=>no
+'AgeGreaterThanEqual30' = '1'; //1=>yes,0=>no
+'Remarks' = 'test';
+'Smoking' = '1';
+'Alcoholic'= '1';  
+
 
 
 
