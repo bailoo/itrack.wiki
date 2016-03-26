@@ -29,7 +29,37 @@ _Required Parameters_:
 'GeoCoord' = '26.49623461286439, 80.25294899940491';
 'PhoneNo' = '7668832636';
 'Email' = 'taseen@iembsys.com';
+'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';  
+
+## 2. LoginVerify  
+When successfull signup.The OTP is generated to there respective mobile no. This Api need to verify when user is newly created.  
+ Url to hit: 
+baseurl/rest_logins/loginVerify.json  
+
+_Required Parameters_:  
+
+
+'LoginId'= 'taseen10';
+'LoginType' = '3';            
+'AccountID' = 'aWVzcGxAdWJ1bnR1XzE0';
+'VerificationCode' = 'WvUE';
 'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';
+
+
+## 2. Login  
+
+_Required Parameters_:  
+
+
+
+'LoginId' = 'taseen';
+'LoginType'= '3';
+'UniqueId' = '';
+'Password'= 'qwe';
+'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';  
+
+            
+  
 
              
 
