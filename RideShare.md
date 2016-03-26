@@ -77,7 +77,7 @@ baseurl/rest_manages/userPreference.json
 _Required Parameters_:  
 
 'AccountID' = 'aWVzcGxAdWJ1bnR1XzEz';
-'Sex' = '2'; //1=>male,2=>female,3=>all
+'Sex' = '2'; //1=>male,0=>female,2=>all
 'AgeLessThan30'= '1'; //1=>yes, 0=>no
 'AgeGreaterThanEqual30' = '1'; //1=>yes,0=>no
 'Remarks' = 'test';
