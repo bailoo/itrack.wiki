@@ -4,6 +4,35 @@ http://54.175.239.41/rest_app_ride_share. IP Address later may be changed to dom
 
 ## 1. SignUp  
   Url to hit: 
-baseurl/rest_manages/signUp.json
+baseurl/rest_manages/signUp.json  
+
+_Required Parameters_:   
+
+**CaseA: if self Signup  **
+
+'LoginId = 'taseen12';
+'LoginType' = '3';
+'UniqueId' = '';
+'Password' = 'taseen';
+'Name'= 'Abdus Salam Taseen';
+'GeoCoord' = '26.49623461286439, 80.25294899940491';
+'PhoneNo' = '7668832636';
+'Email' = 'taseen@iembsys.com';
+'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';  
+
+****CaseB: Signup via Gmail**:**  
+'LoginId = 'taseen12';
+'LoginType' = '1';
+'UniqueId' = '';
+'Password' = 'taseen';
+'Name'= 'Abdus Salam Taseen';
+'GeoCoord' = '26.49623461286439, 80.25294899940491';
+'PhoneNo' = '7668832636';
+'Email' = 'taseen@iembsys.com';
+'GCMRegistrationID'='fcAcYJ1TFeE:APA91bGif1aYZwDnusY7z5Hx2j8JOwgBxMY9YxqPFy27AxOud4f4eO-rWh5ug78U4gw2wzuLLVDSUFUu3XKpyuOb19gHwCts1mV_YRljTXTAoMDqk7zeALWFvrvSSFSL7XcX1wsgThuf';
+
+             
+
+
 
 
