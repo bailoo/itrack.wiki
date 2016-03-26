@@ -193,5 +193,7 @@ _Required Parameters_:
                 //--  
             }  
 
-            
+## 8. Profile Editing  
+
+baseurl/rest_manages/myProfile.json         
 
