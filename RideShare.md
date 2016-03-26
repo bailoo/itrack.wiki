@@ -193,7 +193,183 @@ _Required Parameters_:
                 //--  
             }  
 
-## 8. Profile Editing  
+## 9. My Route 
 
-baseurl/rest_manages/myProfile.json         
+baseurl/rest_manages/myRoute.json   
+  
+_Parameter  _  
 
+'AccountID' = 'aWVzcGxAdWJ1bnR1XzE=';                       
+'ActionType' = 'editall';  
+ if('ActionType'=='edit')
+ {
+       'Parameter'='startLocName';
+       'StartLocName'='Rizwan';
+       'SNo'=1;
+ }
+ if($data['ActionType']=='editall')
+            {
+                $data['SNo']=1;
+                $data['RouteName'] = 'SayedNagar-Rizwan';
+                $data['StartLocName']='RizwanHome';
+                $data['StartLocCoord']='26.476659,80.2714001';
+                $data['EndLocName']='OfficeWR';
+                $data['EndLocCoord']='26.4954104,80.2498801';
+                $data['ViaRoute']='';
+                $data['ViaCoord']='';
+                $data['OnwardTime']='09:45:00';
+                $data['ReturnTime']='07:01:00';
+                $data['Days']='1:1:1:1:1:1:0';
+                $data['Remarks']='2nd Sat Not';
+            }
+            else if($data['ActionType']=='new')
+            {
+                $data['RouteName'] = 'SayedNagar-PankiRoad';
+                $data['StartLocName']='RizwanHome';
+                $data['StartLocCoord']='26.476659,80.2714001';
+                $data['EndLocName']='OfficeWR';
+                $data['EndLocCoord']='26.4954104,80.2498801';
+                $data['ViaRoute']='';
+                $data['ViaCoord']='';
+                $data['OnwardTime']='09:45:00';
+                $data['ReturnTime']='07:01:00';
+                $data['Days']='1:1:1:1:1:1:0';
+                $data['Remarks']='2nd Sat Not';
+            }
+            else if($data['ActionType']=='delete')
+            {
+                $data['SNo']=1;
+            }
+            else if($data['ActionType']=='list')
+            {
+                //--
+            }
+
+## 10. My Route 
+
+baseurl/rest_manages/myRoute.json   
+  
+_Parameter  _ 
+
+ $data['AccountID'] = 'aWVzcGxAdWJ1bnR1XzE=';                       
+            $data['ActionType'] = 'editall';
+            if($data['ActionType']=='edit')
+            {
+                $data['Parameter']='startLocName';
+                $data['StartLocName']='Rizwan';
+                $data['SNo']=1;
+            }
+            if($data['ActionType']=='editall')
+            {
+                $data['SNo']=1;
+                $data['RouteName'] = 'SayedNagar-Rizwan';
+                $data['StartLocName']='RizwanHome';
+                $data['StartLocCoord']='26.476659,80.2714001';
+                $data['EndLocName']='OfficeWR';
+                $data['EndLocCoord']='26.4954104,80.2498801';
+                $data['ViaRoute']='';
+                $data['ViaCoord']='';
+                $data['OnwardTime']='09:45:00';
+                $data['ReturnTime']='07:01:00';
+                $data['Days']='1:1:1:1:1:1:0';
+                $data['Remarks']='2nd Sat Not';
+            }
+            else if($data['ActionType']=='new')
+            {
+                $data['RouteName'] = 'SayedNagar-PankiRoad';
+                $data['StartLocName']='RizwanHome';
+                $data['StartLocCoord']='26.476659,80.2714001';
+                $data['EndLocName']='OfficeWR';
+                $data['EndLocCoord']='26.4954104,80.2498801';
+                $data['ViaRoute']='';
+                $data['ViaCoord']='';
+                $data['OnwardTime']='09:45:00';
+                $data['ReturnTime']='07:01:00';
+                $data['Days']='1:1:1:1:1:1:0';
+                $data['Remarks']='2nd Sat Not';
+            }
+            else if($data['ActionType']=='delete')
+            {
+                $data['SNo']=1;
+            }
+            else if($data['ActionType']=='list')
+            {
+                //--
+            }
+              
+
+## 10. Group 
+
+baseurl/rest_manages/groupUser.json   
+  
+_Parameter  _ 
+
+$data['AccountID'] = 'aWVzcGxAdWJ1bnR1XzE=';                       
+            $data['ActionType'] = 'request';
+            if($data['ActionType']=='request')
+            {
+                $data['GroupMemberAccountID']='aWVzcGxAdWJ1bnR1XzM=';             
+            }
+            else if($data['ActionType']=='reject')
+            {
+                $data['GroupParentAccountID']='aWVzcGxAdWJ1bnR1XzEz='; 
+            }
+            else if($data['ActionType']=='accept')
+            {
+                $data['GroupParentAccountID']='aWVzcGxAdWJ1bnR1XzE0'; 
+            }
+            else if($data['ActionType']=='leave')
+            {
+                $data['GroupParentAccountID']='aWVzcGxAdWJ1bnR1XzE0'; 
+            }           
+            else if($data['ActionType']=='block')
+            {
+                $data['GroupParentAccountID']='aWVzcGxAdWJ1bnR1XzE0'; 
+            }
+            else if($data['ActionType']=='unblock')
+            {
+                $data['GroupParentAccountID']='aWVzcGxAdWJ1bnR1XzE0'; 
+            }  
+
+
+
+## 11. chatReceiver
+
+baseurl/rest_mains/chatReceiver.json  
+  
+_Parameter  _ 
+
+$data['ActionType'] = 'chatone';
+            if($data['ActionType']=='chatrequest')
+            {
+                $data['SelfAccountID'] = 'aWVzcGxAdWJ1bnR1XzY=';
+                $data['ToAccountID'] = 'aWVzcGxAdWJ1bnR1XzI=';
+                //return to mobile
+                //SelfAccountID='123',SelfGCMRegistrationID='3333cdfdfee',ToAccountID='124',ToGCMRegistrationID='yhhhh778hh',status=1
+                              
+            }
+            else if($data['ActionType']=='chatone')
+            {
+                $data['SelfAccountID'] = 'aWVzcGxAdWJ1bnR1XzY=';
+                $data['SelfGCMRegistrationID'] = 'csLzsugv3-k:APA91bE83G1duy6GAJdZb75djI8KreS7BzUHhUGMea59A4hdU7UUglcZPkYzur7_xCTvIMOHAabYJ_3wV8VbY7LSBnEK90iJrVXqcaGLWjgT2zNjgGvgTUIut3zmoos2YrZXvc1VtM4Z';
+                $data['SelfMobile'] = '84239714419';
+                $data['SelfName'] = 'dolly chauhan';
+                $data['ToAccountID'] = 'aWVzcGxAdWJ1bnR1XzI=';
+                $data['ToGCMRegistrationID'] = 'eyPsVlN81GY:APA91bHRboTErrPNZTFYDOcOyFpfNqY6H2c6HAmOYm9uxh5oU-bKMAZLCNt3i4SLQYhbi1ofFj5Qgn9MJ6iGbJaKcSY9xKazURbwBXJCabZSzsn_1DfLNO5i9Rb8USpC-EoKDyki9Ie2';
+                $data['Message']='hello user'; 
+                
+                //return to mobile via gcm
+                 //AccountID='123',SelfGCMRegistrationID='3333cdfdfee',ToAccountID='124',ToGCMRegistrationID='yhhhh778hh',status=1,message='xyz'
+                
+            }  
+                
+
+
+## 12. viewProfile  
+
+baseurl/rest_manages/viewProfile.json  
+  
+_Parameter  _   
+
+'AccountID' = 'aWVzcGxAdWJ1bnR1XzI=';  
+ -----------------------------------------------------
