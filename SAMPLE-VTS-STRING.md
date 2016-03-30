@@ -7,6 +7,26 @@ NORMAL:865733021569413:3.4ALF:1:2839.9060,N:07705.0606,E:186.9:0.0:040515:110237
 ### SAMPLE_STRING -ITC  
 ET215ENSTT;111111;WB1234567891;244;20160202;11:15:33;00002;+21.693715;+078.391256;000.012;000.00;10;1;63950168;12.73;101000;2;0025HASH    
 
+ET215ENSTT;	=> io_header  
+111111;	=> io_device_id  
+WB1234567891;	=> io_code  
+244;	=> io_firmware  
+20160202; => io_date  
+11:15:33;	=> io_time  
+00002;	=> io_cellid  
++21.693715;	=> io_lat  
++078.391256;	=> io_long  
+000.012;	=> io_speed  
+000.00;	=> io_crs  
+10;	=> io_sat  
+1;	=> io_gpslock  
+63950168;	=> io_distance  
+12.73;	=> io_pwrvolt  
+101000;	=> io_value1  
+2; => io_mode  
+0025HASH => io_serial  
+
+
 Status byte from 33  
 --------------------  
 NORMAL:		0	MsgType   
