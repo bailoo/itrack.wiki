@@ -22,6 +22,10 @@ mysql -e "select * from myTable" -u myuser -pxxxxxxxxx mydatabase
 http://stackoverflow.com/questions/9536224/exporting-table-from-amazon-rds-into-a-csv-file  
 
 
+### EXPORT WITH NO DATA  
+mysqldump -u user -h localhost --no-data -p database > database.sql  
+
+
 ### IMPORT  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta  < transporter_chilling_plant_assignment.sql
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta < invoice_mdrm.sql
