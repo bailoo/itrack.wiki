@@ -42,3 +42,6 @@ mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vt
 #### CREATE INDEX -mysql  
 create index ime ON last_data(IMEI);  
 create index dt ON last_data(DateTime);  
+
+php -m | grep mysql  
+
