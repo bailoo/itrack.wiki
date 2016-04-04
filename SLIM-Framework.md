@@ -12,3 +12,15 @@ http://stackoverflow.com/questions/3407823/mysqlnd-driver-in-php-5-3-2-on-ubuntu
 
 http://stackoverflow.com/questions/23158943/install-both-mysql-and-mysqlnd-on-ubuntu-12-04  
 
+### STEPS  
+sudo apt-get install php5-mysqlnd  
+extension=mysqlnd.so    
+sudo php5enmod mysqlnd   
+sudo service apache2 restart (if you're using apache2)  
+or  
+sudo service nginx restart (if you're using nginx)  
+   
+
+
+
+
