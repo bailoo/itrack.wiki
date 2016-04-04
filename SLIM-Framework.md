@@ -7,3 +7,8 @@ http://code.ciphertrick.com/2015/01/01/create-a-restful-api-using-php-my-sql-and
 https://www.hurl.it/  
 
 chrome-extension://hgmloofddffdnphfgcellkdfbfbjeloo/RestClient.html#RequestPlace:default  
+
+http://stackoverflow.com/questions/3407823/mysqlnd-driver-in-php-5-3-2-on-ubuntu-10-04  
+
+http://stackoverflow.com/questions/23158943/install-both-mysql-and-mysqlnd-on-ubuntu-12-04  
+
