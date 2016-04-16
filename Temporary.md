@@ -14,6 +14,11 @@ sudo scp -i /mnt/upload/iTrack.pem -r /mnt/itrack/beta/src/php/gps_report/231/ma
 ### VTSINFO  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
 
+$data['invoices'] = array(array('invoice_id'=>1,0=>array('material_id'=>01,'material_name'=>02),1=>array('material_id'=>11,'material_name'=>12)),array('invoice_id'=>2,0=>array('material_id'=>21,'material_name'=>23),1=>array('material_id'=>31,'material_name'=>32)));  
+
+print_r(json_encode($data));  
+
+
 SELECT DISTINCT vehicle_assignment.device_imei_no,vehicle.vehicle_name, vehicle_grouping.account_id FROM vehicle,vehicle_grouping,vehicle_assignment WHERE vehicle.vehicle_id = vehicle_assignment.vehicle_id AND vehicle_assignment.vehicle_id = vehicle_grouping.vehicle_id AND vehicle_assignment.device_imei_no IN('IMEI') AND vehicle.status=1 AND vehicle_assignment.status=1  
 
 
