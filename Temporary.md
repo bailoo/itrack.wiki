@@ -111,3 +111,5 @@ Files Already Downloaded
 $data['invoices'] = array(array('invoice_id'=>1,0=>array('material_id'=>01,'material_name'=>02),1=>array('material_id'=>11,'material_name'=>12)),array('invoice_id'=>2,0=>array('material_id'=>21,'material_name'=>23),1=>array('material_id'=>31,'material_name'=>32)));  
 
 print_r(json_encode($data));    
+print_r(json_encode($data, true));  //for associative array  
+
