@@ -59,3 +59,18 @@ DOMAIN : ingencce.com
 ### 10. WEATHER FORECASTING SERVER  
 IP : 54.174.222.143  
 
+
+//### LISTENER RESTART SCRIPTS
+
+Server : LISTENER-1  
+IP : 52.20.25.249  
+
+/mnt/jarRunnableBackend/jarPortListerner/AWSDataListener/restart_listener.sh  
+logout  
+
+Server : LISTENER-2  
+IP : 54.172.73.252  
+/mnt/jarRunnableBackend/jarPortListerner/AWSDataListener/restart_listener.sh  
+logout  
+
+
