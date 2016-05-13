@@ -77,3 +77,8 @@ IP : 54.172.73.252
 logout  
 
 
+Server : ANALYTICS  
+IP : 52.6.227.60  
+/mnt/jarRunnableBackend/jarWebservicePull/restart_listener.sh  
+logout  
+
