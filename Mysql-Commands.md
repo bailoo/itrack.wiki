@@ -1,6 +1,7 @@
 ### GRANTING PERMISSION TO IP
 
-GRANT ALL ON alert_session.* TO root@'1.22.173.147' IDENTIFIED BY 'mysql';
+GRANT ALL ON alert_session.* TO root@'1.22.173.147' IDENTIFIED BY 'mysql';  
+GRANT ALL ON iespl_vts_beta.* TO bailoo@'localhost'  
 
 REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'root'@'1.222.173.147';
 
