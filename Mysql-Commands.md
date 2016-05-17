@@ -44,3 +44,8 @@ INNER JOIN country ON
 country.country_id = state.country_id  
 
 GROUP BY (my_transporters.account_id);  
+
+### Reset password  
+SET PASSWORD FOR root@localhost=PASSWORD('newpass');  
+flush priviledges;  
+
