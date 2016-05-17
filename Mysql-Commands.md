@@ -49,3 +49,6 @@ GROUP BY (my_transporters.account_id);
 SET PASSWORD FOR root@localhost=PASSWORD('newpass');  
 flush priviledges;  
 
+### Create new user  
+CREATE USER 'jeffrey'@'localhost' IDENTIFIED BY 'mypass';  
+flush priviledges;   
