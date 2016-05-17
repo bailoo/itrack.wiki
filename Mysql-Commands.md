@@ -51,4 +51,3 @@ flush priviledges;
 
 ### Create new user  
 CREATE USER 'jeffrey'@'localhost' IDENTIFIED BY 'mypass';  
-flush priviledges;   
