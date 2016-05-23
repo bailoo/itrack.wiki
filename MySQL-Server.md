@@ -14,6 +14,17 @@ mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p
 ### EXPORT  
 mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2015_08_07.sql  
 
+
+
+
+mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2016_05_23.sql  
+
+mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_itc_beta > iespl_itc_beta_2016_05_23.sql  
+
+mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_itc_beta trigger_log> trigger_log_2016_05_23.sql  
+
+
+
 ### EXPORT MYSQL QUERY RESULT  
 mysql -u HOST -p --database=dbtest 
   -e "select concat(field1,',',field2,',',field3) FROM tabletest" > tabletest.csv  
