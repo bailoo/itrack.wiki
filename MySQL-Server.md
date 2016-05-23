@@ -2,6 +2,11 @@
 
 server: itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com
 
+
+Endpoint: nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com:3306  
+UserID : nimbumirchidb  
+Passwd : nm#db0516  
+
 user: bailoo
 
 password: not mentioned
