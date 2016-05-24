@@ -45,6 +45,8 @@ mysqldump -u user -h localhost --no-data -p database > database.sql
 
 
 ### IMPORT  
+mysql -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_proto < iespl_vts_proto_2016_05_24.sql  
+
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta  < transporter_chilling_plant_assignment.sql  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta < invoice_mdrm.sql
 
