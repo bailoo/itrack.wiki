@@ -82,3 +82,9 @@ IP : 52.6.227.60
 /mnt/jarRunnableBackend/jarWebservicePull/restart_listener.sh  
 logout  
 
+
+### PHILIPS Account (Server : LISTENER-2, IP : 54.172.73.252)   
+/mnt/jarRunnableBackend/jarPortListerner/AWSDataListener  
+AWS_data_alert_phillips.jar  &  
+
+It is already running and entry in done in restart listener.sh in LISTINER-2. If needed can be killed and restarted.  
