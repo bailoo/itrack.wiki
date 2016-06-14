@@ -113,3 +113,20 @@ $data['invoices'] = array(array('invoice_id'=>1,0=>array('material_id'=>01,'mate
 print_r(json_encode($data));    
 print_r(json_encode($data, true));  //for associative array  
 
+
+
+### ITC Philips test  
+
+cd /mnt/upload  
+sudo chmod 755 AWS_data_alert_phillips.jar  
+
+sudo mv AWS_data_alert_phillips.jar /mnt/jarRunnableBackend/jarPortListerner/AWSDataListener  
+
+cd /mnt/jarRunnableBackend/jarPortListerner/AWSDataListener  
+
+ps aux | grep AWS_data_alert_phillips.jar  
+
+
+export WANHIVERTS=/mnt/GPRSLoggerLocal/envvariable  
+
+java -jar AWS_data_alert_phillips.jar  
