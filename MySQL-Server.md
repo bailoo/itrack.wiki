@@ -13,10 +13,11 @@ password: not mentioned
 
 database: itrack
 
-### Syntax  
-mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
-
+### DB Connect  -MAIN  
 mysql -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
+
+### DB Connect  -ITC  
+mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
 
 ### EXPORT  
 mysqldump -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_proto > iespl_vts_proto_2016_05_24.sql  
