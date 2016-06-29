@@ -138,4 +138,8 @@ Commands to switch between buffers:
 :vsp    vertical  
 
 :n -> Move to next file
-:N -> Move to previous file  
+:N -> Move to previous file   
+
+
+sudo tar -zcvf spm_16062016.tar.dz /var/www/html/spm --exclude=/var/www/html/spm/uploads
+
