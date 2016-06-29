@@ -140,6 +140,6 @@ Commands to switch between buffers:
 :n -> Move to next file
 :N -> Move to previous file   
 
-
-sudo tar -zcvf spm_16062016.tar.dz /var/www/html/spm --exclude=/var/www/html/spm/uploads
+### EXCLUDE DIRECTORY WHILE MAKING TAR  
+sudo tar -zcvf itrack_2016_06_29.tar.dz /mnt/itrack --exclude=/mnt/itrack/itrack_proto  
 
