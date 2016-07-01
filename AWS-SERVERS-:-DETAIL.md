@@ -3,8 +3,9 @@ IP: 52.3.186.189
 Process : Main VTS - www.itracksolution.com  
 
 ### 2.Analytics server       
-IP: 52.6.227.60  
+IP: 54.209.239.51  
 www.itrackanalytics.co.in  
+(OLD analytics-obsolete : 52.6.227.60)  
 
 Processes : ITC web services, php motherdairy reports  
 
@@ -36,7 +37,7 @@ spm
 ecodrivesolution.co.in  
 
 
-### 6.Go4 server  
+### 6.Go4 server -Obsolete 
 IP: 111.118.182.147  
 Processes : www.itracksolution.co.in  
 www.tracemyvehicle.co.in  
@@ -44,7 +45,9 @@ www.tracemyvehicle.co.in
 
 ### 7.Test Server  
 IP : 54.175.239.41  
-Processes: ecodrivesolution.com (MyTransporter)  
+www.nimbumirchee.co.in  
+rest_nimbu_mirchee  
+rest_api rideshare 
 CUGL  
 
 ### 8.Local server  
