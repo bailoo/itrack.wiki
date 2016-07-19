@@ -18,3 +18,7 @@ sudo ln -s /mnt/itrack/beta beta
 
 ### GITHUB USAGE  
 https://guides.github.com/activities/hello-world/  
+
+### GIT HELP  
+git help -a  
+
