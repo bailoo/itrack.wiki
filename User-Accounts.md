@@ -1,3 +1,15 @@
+
+### Person  
+GroupID - 0024  
+UserID - master  
+Password - rspl#rspl  
+
+### NDT (Black box)  
+GroupID - 0068  
+UserID - NDT  
+Password - NDT  
+
+
 +------------------------+------------+  
 | user_id                | account_id |  
 +------------------------+------------+  
