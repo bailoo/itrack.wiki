@@ -69,3 +69,7 @@ create index dt ON last_data(DateTime);
 
 php -m | grep mysql  
 
+
+### LOCAL DATABASE  
+user : root
+Pass : local#nmdb
