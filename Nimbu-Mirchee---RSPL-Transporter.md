@@ -20,10 +20,18 @@ tender_result_nm
 
 **Table Name and Usage:**  
 1. tender_request_nm : This table for publishing tender with its line number , line number may be multiple for one tender. For example:  
-sno | tender_id | line_id | ...  
-1       1           1
-2       1           2  
-3       1           3  
+
+|sno|  tender_id    |  line_id |
+|---|:-------------:|---------:|
+| 1 |  1            | 1        |
+| 2 |  1            |   2      |
+| 3 |  2            |    3     |
+
+
+
+
+
+
 
 
 
