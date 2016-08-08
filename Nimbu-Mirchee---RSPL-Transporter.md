@@ -19,13 +19,19 @@ tender_result_nm
 **# REST API for Mobile is developed in Cake PHP 2.8, with the follwing documentation.**  
 
 **Table Name and Usage:**  
-1. tender_request_nm : This table for publishing tender with its line number , line number may be multiple for one tender. For example:  
+1. **tender_request_nm** : 
+(a). This table for publishing tender with its line number , line number may be multiple for one tender. For example:  
 
 |sno|  tender_id    |  line_id |
 |---|:-------------:|---------:|
 | 1 |  1            | 1        |
 | 2 |  1            |   2      |
-| 3 |  2            |    3     |
+| 3 |  2            |    3     |  
+
+(b). from_site_id, to_site_id : it may be comma separated multiple id as foreign key of site_registration_customer_nm  . But site id value will reflect to its value.  
+
+condition: if site id in table is 1,2,3 but transporter to which this tender reflect having assigned site id is 1 and 3 then only value of 1 and 3 will reflect
+
 
 
 
