@@ -46,10 +46,11 @@ In case of API we send site_name with its 0 / 1 flag value to identify the trans
 
 **# Rest API for call live tender:**
 
-
-
-
-
+**# Table :customer_tender_feature_nm:** //
+Feature_id  1,2,3
+default_name  site_id_wise,partial_bid,tender_open
+feature_enabled  1,1,1
+customer_id  2083,2083,2083
 
 
 
