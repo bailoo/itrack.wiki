@@ -18,7 +18,7 @@ material_info_nm
 
 'TransporterMappingNM','Account','AccountDetail','MyTransporter','EmailLog','TenderRequestNM','SiteRegistrationTransporterNM','SiteRegistrationCustomerNM','BiddingInfoNM','TenderResultNM','MaterialInfoNM'  
 
-**# REST API for Mobile is developed in Cake PHP 2.8, with the follwing documentation.**  
+**# REST API for Mobile is developed in Cake PHP 2.8, with the following documentation.**  
 
 **Table Name and Usage:**  
 1. **tender_request_nm** : 
