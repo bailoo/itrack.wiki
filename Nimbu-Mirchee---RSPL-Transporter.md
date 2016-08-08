@@ -33,7 +33,10 @@ tender_result_nm
 condition: 1.  if partial bid and multiple site_id may or may not assigned to transporter but atleast 1 site id for transportation (from-to) matched then we allowed to view tender and bid partially to that site which is assigend.
 In case of API we send site_name with its 0 / 1 flag value to identify the transporter apps that this site is not assigned to you.So in apps if mistaken check the siteid then it not allowed to submit.  
 
+(c). **Vehicle_capacity**:  Tender provider provide vehicle capacity according to its need 9 tone,15tn,1109 etc  
 
+
+(d). **Tender_type**: onetime /rolling :  if onetime then transporter not able to see whether she is a least bidder while in rolling bidder able to watch if she is a least bidder or not.
 
 
 
