@@ -38,9 +38,13 @@ In case of API we send site_name with its 0 / 1 flag value to identify the trans
 (c). **Vehicle_capacity**:  Tender provider provide vehicle capacity according to its need 9 tone,15tn,1109 etc  
 
 
-(d). **Tender_type**: onetime /rolling :  if onetime then transporter not able to see whether she is a least bidder while in rolling bidder able to watch if she is a least bidder or not.
+(d). **Tender_type**: onetime /rolling :  if onetime then transporter not able to see whether she is a least bidder while in rolling bidder able to watch if she is a least bidder or not.  
 
+(e).** Partial_bid_allowed**: if value 1 then allowed else if value is 0 then not allowed.  
 
+(f). **Open_close_tender**: if value is 1 then it is open to all transporter and if 0 then it is inside the boundary of customer's transporter  
+
+**# Rest API for call live tender:**
 
 
 
