@@ -30,7 +30,9 @@ tender_result_nm
 
 (b). from_site_id, to_site_id : it may be comma separated multiple id as foreign key of site_registration_customer_nm  . But site id value will reflect to its value.  
 
-condition: if site id in table is 1,2,3 but transporter to which this tender reflect having assigned site id is 1 and 3 then only value of 1 and 3 will reflect
+condition: 1.  if partial bid and multiple site_id may or may not assigned to transporter but atleast 1 site id for transportation (from-to) matched then we allowed to view tender and bid partially to that site which is assigend.
+In case of API we send site_name with its 0 / 1 flag value to identify the transporter apps that this site is not assigned to you.So in apps if mistaken check the siteid then it not allowed to submit.  
+
 
 
 
