@@ -4,3 +4,7 @@ http://www.online-convert.com/
 ### Remove last character php 
 substr("a,b,c,d,e,", 0, -1)  
 
+### LAT LONG FINDER  
+http://www.movable-type.co.uk/scripts/latlong.html  
+
+
