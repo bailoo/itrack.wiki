@@ -22,8 +22,40 @@ Data Mode : Webservice (noviretech)
 
 In case of query please call Ravi at 92140-82127    
 
-### Sonai Coop Tankers 
+### SONAI COOP TANKERS   
 Person : Suman ji  
+### SONAI COOP PROTOCOL   
+
+Format：$$(2 Bytes) + Len(2 Bytes) + IMEI(15 Bytes) + | + AlarmType(2 Bytes) + GPRMC + | +
+PDOP + | + HDOP + | + VDOP + | + Status(12 Bytes) + | + RTC(14 Bytes) + | + Voltage(8 Bytes)
++ | + ADC(8 Bytes) + | + LACCI(8 Bytes) + | + Temperature(4 Bytes) | +Mile-meter+| +Serial(4
+Bytes) + | + Checksum (4 Byte) + \r\n(2 Bytes)  
+
+RELEVANT PARAMETERS  
+alarm type : (only consider in case of heart beat or interval)  
+0888 -heart beat  
+AA -interval  
+
+GPRMC data format  :  
+1    = UTC of position fix  
+2    = Data status (V=navigation receiver warning)  
+3    = Latitude of fix  
+4    = N or S  
+5    = Longitude of fix  
+6    = E or W  
+7    = Speed over ground in knots  
+8    = Track made good in degrees True  
+9    = UT date  
+10   = Magnetic variation degrees (Easterly var. subtracts from true course)  
+11   = E or W  
+12   = Checksum  
+
+DATA :
+RTC - Datetime   
+
+Voltage -
+
+
 
 
 
