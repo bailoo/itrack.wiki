@@ -5,6 +5,7 @@ Data Mode : Listener app (Blackbox)
 ### LOCANIX  
 Main person in loop :  Baburam mistry
 Data Mode : Rest api (URL : http://www.itracksolution.com/src/php/uploadItrackJsonData.php)  
+sunrise transport
 
 ### NOVIRETECH  (ITC/ICICI)  
 Main person in loop :  Shyamal, Bhavnesh  
