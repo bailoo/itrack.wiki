@@ -28,6 +28,11 @@ Person : Suman ji
 
 ### 1.TrackMyWheel - CosmicGPS
 ###  COSMIC GPS PROTOCOL   
+http://cosmicagps.in/external/api/v2/vehicle/sonai/868683020153577
+
+### 2.EzeeTracker  
+Mr.Chandrashekhar Iyer  
+http://cosmicagps.in/external/api/v2/vehicle/sonai/868683020153577  
 
 Format：$$(2 Bytes) + Len(2 Bytes) + IMEI(15 Bytes) + | + AlarmType(2 Bytes) + GPRMC + | +
 PDOP + | + HDOP + | + VDOP + | + Status(12 Bytes) + | + RTC(14 Bytes) + | + Voltage(8 Bytes)
@@ -58,10 +63,6 @@ RTC - Datetime
 
 Voltage -
 
-
-### 2.EzeeTracker  
-Mr.Chandrashekhar Iyer  
-http://cosmicagps.in/external/api/v2/vehicle/sonai/868683020153577  
 
 
 
