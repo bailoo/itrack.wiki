@@ -60,6 +60,8 @@ Voltage -
 
 
 ### 2.EzeeTracker  
+Mr.Chandrashekhar Iyer  
+http://cosmicagps.in/external/api/v2/vehicle/sonai/868683020153577  
 
 
 
