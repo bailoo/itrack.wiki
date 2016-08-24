@@ -1,3 +1,7 @@
+### CLEAR CACHE MYSQL QUERY -RAW MILK SERVER GENERATED   
+update invoice_mdrm set plant_outtime='0000-00-00 00:00:00',plant_intime='0000-00-00 00:00:00',chilling_plant_outtime='0000-00-00 00:00:00',gprs_chilling_plant='',gprs_plant='';  
+
+
 ### LOG ALERT DETAIL
 ID : logalert14@gmail.com  
 Pass: log123414  
