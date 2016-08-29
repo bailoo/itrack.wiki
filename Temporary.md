@@ -142,4 +142,5 @@ F:\Eclipse_Webservices_64-BIT\plugins\org.apache.axis_1.4.0.v201005080400\lib
 F:\ESSENTIALS  
 F:\Eclipse_Webservices_64-BIT\plugins\org.apache.commons.discovery_0.2.0.v201004190315\lib  
 F:\Eclipse_Webservices_64-BIT\plugins\javax.xml.rpc_1.1.0.v201005080400\lib  
+F:\Eclipse_Webservices_64-BIT\plugins\javax.xml.soap_1.2.0.v201005080501\lib  
 F:\Eclipse_Webservices_64-BIT\plugins  
