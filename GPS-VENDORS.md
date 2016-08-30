@@ -64,8 +64,60 @@ RTC - Datetime
 Voltage -
 
 
+### Webservice ALL - 
+
+### WebserviceITC_Aditi  
+URL url = new URL("http://parasmani.adititracking.com/basic_tracking_data.php?show_stopped=true&show_idling=true&show_moving=true&show_inactive=true&show_unreachable=true&user_id=5243&order_by=0&order_type=1&show_alert=true&user_name=parasmaniroadlines&hash_key=MXVAKLEXMFSZNJVW");			
+
+### WebserviceITC_Dsmsoft  
+http://traccia.in/wstraccia/service.asmx
+
+### WebserviceITC_Groupten  
+https://findyourvehicle.in/TrackSys/getLiveDatas?userName=jsm&imei="+vehicleNoString;
 
 
+### WebserviceITC_Newwaves  
+http://fleetradar24x7.com/android/triplogtpt.php?imei="+vehicleNoString+"&sdt="+startdateGMT1+"&edt="+enddateGMT1;
+
+
+### WebserviceITC_NovireJagjeet  
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/%7Bmethod:%22ref_RealTimeDataFetch%22,username:%22jagjeet_user%22,password:%22welcome%22%7D/%7Bfrom_dateTime:%22"+startdate1+"%22,to_dateTime:%22"+enddate1+"%22%7D";
+
+
+### WebserviceITC_NovireUnique  
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/%7Bmethod:%22ref_RealTimeDataFetch%22,username:%22unique_user%22,password:%22welcome%22%7D/%7Bfrom_dateTime:%22"+startdate1+"%22,to_dateTime:%22"+enddate1+"%22%7D";
+
+
+### WebserviceITC_Omnitalk  
+http://118.67.240.88:5009/Service.asmx
+
+
+### WebserviceITC_Riddhi  
+http://118.67.240.88:5009/Service.asmx
+
+
+### WebserviceITC_Rivigo  
+http://clientapi.rivigo.com/itc/runningvehicles
+
+
+### WebserviceITC_Trimble  
+http://210.210.24.103:8080/SSJS/service/user/json/locationDetails/thirdPartyDataTF?key=KAP5345
+
+
+### WebserviceLupin_NovireSheetal  
+http://webservice.noviretechnologies.com/ws3/rest/controller/services/%20%7Bmethod:%22ref_CurrentStatusDataSendWF%22,username:%22sheetal_user%22,password:%22sheetal7886%22%7D/%7BvehicleNo:%22"+vehicleNoString+"%22%7D";
+
+
+### WebserviceMD_Fleetox  
+http://vtrackgps.com/vehicleLatestPositionService/?apiKey=E59DEC71FC9C8FAFC3C331E9E7329&vehicleId="+vehicleNoString;
+
+
+### WebserviceMD_Flitrack  
+http://track24.in/jsp/Service_v.jsp?user=5781&pass=5781
+
+
+### WebserviceMD_TMWCosmicagps  
+http://cosmicagps.in/external/api/v2/vehicle/sonai/"+vehicleNoString;
 
 
 
