@@ -144,3 +144,13 @@ F:\Eclipse_Webservices_64-BIT\plugins\org.apache.commons.discovery_0.2.0.v201004
 F:\Eclipse_Webservices_64-BIT\plugins\javax.xml.rpc_1.1.0.v201005080400\lib  
 F:\Eclipse_Webservices_64-BIT\plugins\javax.xml.soap_1.2.0.v201005080501\lib  
 F:\Eclipse_Webservices_64-BIT\plugins  
+
+
+
+### RENAME DEVICE  
+select * from device_assignment where device_imei_no IN('GJ02XX1683','GJ02XX1815','GJ02VV9390','GJ02VV5589','GJ02Z8585','GJ02VV9376','GJ02XX9705','GJ02XX9729','GJ2 XX 9495','GJ2 XX 2727','GJ2XX4505','GJ2XX4618');  
+
+select * from vehicle_assignment where device_imei_no IN('GJ02XX1683','GJ02XX1815','GJ02VV9390','GJ02VV5589','GJ02Z8585','GJ02VV9376','GJ02XX9705','GJ02XX9729','GJ2 XX 9495','GJ2 XX 2727','GJ2XX4505','GJ2XX4618');
+
+select * from device_manufacturing_info where device_imei_no IN('GJ02XX1683','GJ02XX1815','GJ02VV9390','GJ02VV5589','GJ02Z8585','GJ02VV9376','GJ02XX9705','GJ02XX9729','GJ2 XX 9495','GJ2 XX 2727','GJ2XX4505','GJ2XX4618');
+
