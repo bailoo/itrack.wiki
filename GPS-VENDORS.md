@@ -67,6 +67,8 @@ Voltage -
 ### Webservice ALL - 
 
 ### WebserviceITC_Aditi  
+http://aditigps.com/jsp/Service.jsp?user=toefl&pass=123456  
+
 URL url = new URL("http://parasmani.adititracking.com/basic_tracking_data.php?show_stopped=true&show_idling=true&show_moving=true&show_inactive=true&show_unreachable=true&user_id=5243&order_by=0&order_type=1&show_alert=true&user_name=parasmaniroadlines&hash_key=MXVAKLEXMFSZNJVW");			
 
 ### WebserviceITC_Dsmsoft  
