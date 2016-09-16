@@ -36,7 +36,11 @@ mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iesp
 
 
 
-### EXPORT MYSQL QUERY RESULT  
+### EXPORT MYSQL QUERY RESULT  (AWS SERVER)   
+
+mysql -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta -B -e "Query"  | sed "s/'/\'/;s/\t/\",\"/g;s/^/\"/;s/$/\"/;s/\n//g" > /mnt/upload/query_detail.csv
+
+
 mysql -u HOST -p --database=dbtest 
   -e "select concat(field1,',',field2,',',field3) FROM tabletest" > tabletest.csv  
 
