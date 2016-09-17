@@ -143,3 +143,11 @@ Commands to switch between buffers:
 ### EXCLUDE DIRECTORY WHILE MAKING TAR  
 sudo tar -zcvf itrack_2016_06_29.tar.dz /mnt/itrack --exclude=/mnt/itrack/itrack_proto  
 
+
+### GET PROCESS ID EXCLUDING GREP IN BASH   
+#!/bin/sh  
+
+b= ps aux | grep  "[W]ebserviceLupin_NovireSheetal.jar" | awk '{ printf $2 }'  
+
+echo $b  
+
