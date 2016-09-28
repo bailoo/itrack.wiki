@@ -151,3 +151,5 @@ b= ps aux | grep  "[W]ebserviceLupin_NovireSheetal.jar" | awk '{ printf $2 }'
 
 echo $b  
 
+### GET OPEN PORTS  
+netstat -ntlp | grep LISTEN  
