@@ -5,3 +5,5 @@
 5. Dynamic jar loader
 6. Polypack plant out issue
 
+Update listener to update last location every 1 min instead of 10 sec
+VTS_AWSDataListener2_okResp
