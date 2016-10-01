@@ -153,3 +153,11 @@ echo $b
 
 ### GET OPEN PORTS  
 netstat -ntlp | grep LISTEN  
+
+##### SYNC LINUX TIME WITH NTP  
+http://www.howtogeek.com/tips/how-to-sync-your-linux-server-time-with-network-time-servers-ntp/  
+sudo apt-get install ntp  
+yum install ntp  
+vi /etc/ntp.conf  
+
+
