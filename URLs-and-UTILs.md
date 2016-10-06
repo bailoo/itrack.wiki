@@ -19,3 +19,4 @@ http://webeeoo.com/new-sima/index.html
 #### FIND ANGLE BETWEEN TWO LAT LNG  
 http://www.igismap.com/formula-to-find-bearing-or-heading-angle-between-two-points-latitude-longitude/  
 
+http://gistools.igismap.com/bearing  
