@@ -162,4 +162,4 @@ Pass: chartericici7
 vehicle: NL01L7733  
 DateTime From : 2016/06/02 14:00:00
 DateTime To: 2016/06/02 19:10:46  
-Distance is decreasing then making L shape and goes 10 km then reversed  
+Distance is decreasing while taking L Shape turn then goes 10 km then reversed and then again goes to straight  
