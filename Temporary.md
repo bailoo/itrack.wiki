@@ -154,3 +154,12 @@ select * from vehicle_assignment where device_imei_no IN('GJ02XX1683','GJ02XX181
 
 select * from device_manufacturing_info where device_imei_no IN('GJ02XX1683','GJ02XX1815','GJ02VV9390','GJ02VV5589','GJ02Z8585','GJ02VV9376','GJ02XX9705','GJ02XX9729','GJ2 XX 9495','GJ2 XX 2727','GJ2XX4505','GJ2XX4618');
 
+
+### RR TEST  
+Group : 0159  
+User : itc  
+Pass: chartericici7   
+vehicle: NL01L7733  
+DateTime From : 2016/06/02 14:00:00
+DateTime To: 2016/06/02 19:10:46  
+Distance is decreasing then making L shape and goes 10 km then reversed  
