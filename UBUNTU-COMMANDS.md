@@ -161,3 +161,10 @@ yum install ntp
 vi /etc/ntp.conf  
 
 
+#### CHECK IF SCRIPT IS ALREADY RUNNING LINUX BASH  
+if ! [ $( ps aux | grep  "[W]ebserviceLupin_NovireSheetal.jar" | awk '{ printf $2 }') ]  
+then  
+echo "Exist"  
+fi  
+
+
