@@ -1,8 +1,11 @@
 RR Alert
-Person location
+Alert for stopping webservice
+UPL report
+GCM mobile notification
+
+
 Polypack
 Rawmilk
-
 
 1. Multiple IP for Cassandra access  
 2. Delete June to Aug 2015 data  
