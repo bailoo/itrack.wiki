@@ -167,4 +167,8 @@ then
 echo "Exist"  
 fi  
 
+### CHECK ACCESS LOG UBUNTU  
+tail -f /var/log/apache2/access.log  
+
+netstat -na | grep 'ESTA'  
 
