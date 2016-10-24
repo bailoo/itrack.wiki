@@ -163,3 +163,62 @@ vehicle: NL01L7733
 DateTime From : 2016/06/02 14:00:00
 DateTime To: 2016/06/02 19:10:46  
 Distance is decreasing while taking L Shape turn then goes 10 km then reversed and then again goes to straight  
+
+
+
+### MAJOR CHANGES IN WEBSERVICES  
+STEP  
+
+public class TransactionServer implements Runnable {  
+
+public static boolean processsComplete = true;  
+
+start_process();  
+
+
+	public static void start_process() {  
+		//idleConnectionsRemovedOn=System.currentTimeMillis();  
+		System.out.println("Process-Started");  
+		running=true;  
+		long millis1=0,millis2=0;    
+		millis1 = System.currentTimeMillis();    
+		
+		while(running)   
+		{
+			try {  							
+				//Process the events  
+				if( ( (millis2==0) || (((millis2 - millis1)) > 60000)) && (processsComplete) ) {  //2 mins  
+					processsComplete = false;  
+					dispatch();  
+					//System.out.println("millis2="+millis2+" ,millis1="+millis1);  
+					System.out.println("e");  
+					if(millis2 > 0) {  
+						millis1 = millis2;  
+					}  
+				}  
+				millis2 = System.currentTimeMillis();  
+				//Remove all idle connections and those which have been marked for closure  
+				Thread.sleep(30000);  //30 seconds    
+				//System.out.println("Finished:"+millis2);  
+			}  
+			catch (Exception e) {  
+//				Application.writeLog("TransactionServer[run] Exception: "+e.getMessage(),   SystemLogger.SEVERE);  
+				e.printStackTrace();  
+			}  
+		}  
+	}  
+
+	
+private static void dispatch() throws IOException {  
+
+processsComplete = true;	//SET PROCESS AS COMPLETE  
+
+private static boolean running=false;  
+
+
+
+
+
+
+
+
