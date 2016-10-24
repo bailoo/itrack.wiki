@@ -1,3 +1,11 @@
+### LOCAL OFFICE NETWORK
+1. RGTECH  
+103.210.29.74 to 103.210.29.78 
+
+2. RELIANCE
+115.249.137.65  
+
+
 ### IP Address : PersonTracker Server 
 54.172.73.252
 
