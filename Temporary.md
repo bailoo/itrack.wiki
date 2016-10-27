@@ -215,8 +215,151 @@ processsComplete = true;	//SET PROCESS AS COMPLETE
 
 private static boolean running=false;  
 
-
-
+### VENDOR LIST  
+sudo sudo mkdir DSMSoft                    
+cd DSMSoft                                 
+sudo touch TN45AT0941                      
+sudo touch TN45AT4626                      
+sudo touch TN45AT5155                      
+sudo touch TN45AT6206                      
+sudo touch TN45AU1607                      
+sudo touch TN45AU5752                      
+sudo touch TN45AU9073                      
+sudo touch TN45BA4441                      
+sudo touch TN45BA4494                      
+sudo touch TN45BA4740                      
+cd ..                                      
+                                           
+sudo sudo mkdir Aditi                      
+cd Aditi                                   
+sudo touch MH 04 EB 4795                   
+sudo touch MH 04 EB 5054                   
+sudo touch MH 04 EB 5419                   
+sudo touch MH 04 EB 5423                   
+sudo touch MH 04 EB 6194                   
+sudo touch MH 04 EB 6198                   
+sudo touch MH 04 EB 6206                   
+sudo touch MH 04 EB 8976                   
+sudo touch MH 04 EB 8977                   
+sudo touch MH 04 EL 1370                   
+cd ..                                      
+                                           
+                                           
+sudo sudo mkdir Newwaves                   
+cd Newwaves                                
+sudo touch 860194030614812                 
+sudo touch 860998029969445                 
+sudo touch 865879020132230                 
+sudo touch 861001005845744                 
+sudo touch 861001005842477                 
+sudo touch 865879020141264                 
+sudo touch 865879020048436                 
+sudo touch 861001005841016                 
+sudo touch 861001005799677                 
+sudo touch 865879020113933                 
+cd ..                                      
+                                           
+sudo sudo mkdir Trimble                    
+cd Trimble                                 
+sudo touch HR38P9228                       
+sudo touch HR38Q0562                       
+sudo touch HR38Q6503                       
+sudo touch HR38Q6505                       
+sudo touch HR38Q6506                       
+sudo touch HR38Q6507                       
+sudo touch HR38Q6508                       
+sudo touch HR38Q6509                       
+sudo touch HR38Q6510                       
+sudo touch HR38Q6620                       
+cd ..                                      
+                                           
+sudo sudo mkdir NovireSheetal              
+cd NovireSheetal                           
+sudo touch 863071018752714                 
+sudo touch 863071018755816                 
+sudo touch 863071018736964                 
+sudo touch 863071018754207                 
+sudo touch 868324022252527                 
+sudo touch 863071018751955                 
+sudo touch 863071018753647                 
+sudo touch 863071018754603                 
+sudo touch 868324022244326                 
+sudo touch 863071018758992                 
+cd ..                                      
+                                           
+                                           
+sudo sudo mkdir ElixiatechTransline        
+cd ElixiatechTransline                     
+sudo touch MH46AF3163                      
+sudo touch MH46AF3164                      
+sudo touch MH46AF4195                      
+sudo touch MH46AR1688                      
+sudo touch MH46AR1691                      
+sudo touch MH46H5406                       
+sudo touch MH46H5407                       
+sudo touch MH46H5408                       
+sudo touch MH46H5458                       
+sudo touch MH46H5460                       
+cd ..                                      
+                                           
+sudo sudo mkdir TrackMyWheels              
+cd TrackMyWheels                           
+sudo touch 459710040911654                 
+sudo touch 459710040907348                 
+sudo touch 868683020123596                 
+sudo touch 868683020111096                 
+sudo touch 868683020153221                 
+sudo touch 868683020153577                 
+sudo touch 459710040391170                 
+sudo touch 868683020137703                 
+sudo touch 359710046610714                 
+sudo touch 459710040907686                 
+cd ..                                      
+                                           
+sudo sudo mkdir AxesTrack                  
+cd AxesTrack                               
+sudo touch RJ14GD6413                      
+sudo touch RJ14GD9543                      
+sudo touch RJ14GE1367                      
+sudo touch RJ18GA5012                      
+sudo touch RJ32G2663                       
+cd ..                                      
+                                           
+sudo sudo mkdir FliTrack                   
+cd FliTrack                                
+sudo touch GJ02VV2779                      
+sudo touch GJ02VV2943                      
+sudo touch GJ02VV3349                      
+sudo touch GJ02VV3359                      
+sudo touch GJ02VV3753                      
+sudo touch GJ02VV4146                      
+sudo touch GJ02VV5730                      
+sudo touch GJ02VV5781                      
+sudo touch GJ02VV6390                      
+sudo touch GJ02VV6898                      
+cd ..                                      
+                                           
+sudo sudo mkdir Fleetox                    
+cd Fleetox                                 
+sudo touch RJ13GA2155                      
+sudo touch RJ31G6392                       
+sudo touch RJ31G6821                       
+sudo touch RJ31G6887                       
+sudo touch RJ31GA3325                      
+sudo touch RJ31GA3700                      
+sudo touch RJ31GA3866                      
+sudo touch RJ31GA6392                      
+cd ..                                      
+                                           
+sudo sudo mkdir FleetVigil                 
+cd FleetVigil                              
+sudo touch 7219874136                      
+sudo touch 7219874140                      
+sudo touch 9561086099                      
+sudo touch 9766493558                      
+sudo touch 9561084838                      
+sudo touch 9561085047                      
+sudo touch 9561086112                      
 
 
 
