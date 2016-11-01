@@ -172,6 +172,8 @@ tail -f /var/log/apache2/access.log
 
 netstat -na | grep 'ESTA'  
 
+
+### Apache2 PREFORK  
 /etc/apache2/mods-available  
 sudo vim mpm_prefork.conf  
 
