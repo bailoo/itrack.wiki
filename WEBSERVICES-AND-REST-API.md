@@ -68,3 +68,7 @@ http://webservice.noviretechnologies.com/ws3/rest/controller/services/
 {method:"ref_RealTimeDataFetch",username:"unique_user",password:"welcome"}/ 
 {from_dateTime:"15102015172500",to_dateTime:"15102015173500",vehicles:"'NL01L0014','NL01L0017'"}    
 
+
+### SOAP TESTER  
+http://www.plumvoice.com/soaptester/  
+
