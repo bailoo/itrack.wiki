@@ -1,7 +1,7 @@
 ### IP Address : ITC Server 
 
 ### Webservices     
-54.175.161.192   
+52.87.158.35 
 
 ### OLD   
 54.173.147.85 
