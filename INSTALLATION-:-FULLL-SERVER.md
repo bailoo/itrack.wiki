@@ -52,6 +52,16 @@ source ~/.bashrc
 
 sudo apt-get install php5    
 sudo apt-get install php5-mysql php5-gd    
+
+### INSTALL MYSQL   
+The program 'mysql' can be found in the following packages:  
+ * mysql-client-core-5.5  
+ * mariadb-client-core-5.5  
+ * mysql-client-core-5.6  
+ * percona-xtradb-cluster-client-5.5  
+Try: sudo apt-get install <selected package>  
+
+  
 sudo apt-get install mysql-client  
 sudo apt-get install mysql-server    
 sudo apt-get install php5-curl    
