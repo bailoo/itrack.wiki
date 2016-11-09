@@ -1,3 +1,7 @@
+### GET UBUNTU VERSION   
+lsb_release -a  
+
+
 ### Install Apache2  
 sudo apt-get update  
 sudo apt-get upgrade  
