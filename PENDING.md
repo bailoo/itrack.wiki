@@ -1,3 +1,15 @@
+ITC Trip -Taseen  
+Beed Plan - Taseen + parwez + rizwan  
+Blue no gps - rizwan  
+Listener - rizwan   
+Admin Users - rizwan  
+Instaclustr compaction - rizwan  => script 
+script step :   
+how to take backup (excel csv from cassandra)  
+make imei+date key   
+take backup  
+delete old data  
+
 RR Alert
 Alert for stopping webservice
 UPL report
