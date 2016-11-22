@@ -3,13 +3,22 @@ Beed Plan - Taseen + parwez + rizwan
 Blue no gps - rizwan  
 Listener - rizwan   
 Admin Users - rizwan  
+### CASSANDRA BACKUP   
 Instaclustr compaction - rizwan  => script 
 script step :   
-how to take backup (excel csv from cassandra)  
+how to take backup (excel csv from cassandra) 
+
+1. One way you could do it is through the CQL COPY TO/FROM commands, which will allow you to copy out data to a CSV
+you may have issues with COPY TO/FROM on large datasets however  
+If you just want to save deleted data, you could query it prior to deleting and write a script to transform it into a CSV  
+
+2. Otherwise another option is Spark, which is handy for querying large amounts of data, however our Spark add-on is +20% of the node cost, which probably wouldn't be worth it for backups alone.  
+
 make imei+date key   
 take backup  
 delete old data  
 
+### RR ALERT  
 RR Alert
 Alert for stopping webservice
 UPL report
