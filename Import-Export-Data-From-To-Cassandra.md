@@ -7,4 +7,10 @@ There are three ways to export/import data from/to Cassandra:
    This option unfortunately only available for Datastax Enterprise Edition (DSE) and not for community edition. The sqoop in DSE is specially modified for export/import on Cassandra.
 
 3. ETL Tools
-   This option is also not free. It requires some softwares to do the export/import data. Some ETL tools that can do this are Jaspersoft, Talend and Pentaho.
+   This option is also not free. It requires some softwares to do the export/import data. Some ETL tools that can do this are Jaspersoft, Talend and Pentaho.  
+
+
+COPY airplanes
+(name, mach, year, manufacturer)
+ TO 'temp.csv'
+
