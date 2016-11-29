@@ -52,3 +52,6 @@ FLUSH PRIVILEGES;
 
 ### Create new user  
 CREATE USER 'jeffrey'@'localhost' IDENTIFIED BY 'mypass';  
+
+
+select vehicle.vehicle_name, vehicle_assignment.device_imei_no, vehicle_assignment.create_date, vehicle_assignment.create_id, vehicle_assignment.edit_id, vehicle_assignment.status From vehicle,vehicle_assignment,vehicle_grouping,account where vehicle_assignment.vehicle_id = vehicle_grouping.vehicle_id AND vehicle_grouping.account_id = account.account_id AND vehicle_grouping.vehicle_id = vehicle.vehicle_id AND vehicle_assignment.vehicle_id = vehicle.vehicle_id AND vehicle_grouping.account_id=4 ORDER BY vehicle_assignment.create_date DESC;   
