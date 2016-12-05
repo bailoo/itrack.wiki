@@ -1,6 +1,47 @@
 #### TEST STRING -NORMAL VTS    
 NORMAL:661231031744301:v1.35C:1:2312.5630,N:07726.1914,E:507.5:7.408000:111215:132002.000:13::084424.382812:7:7:4:5:9:7:5:5:0:13.784249:0:0:0:0:1:0;  
 
+#### ACTUAL STRING INDEXES   
+Actual DataString -Normal     
+=========================   
+0=> messageType  
+1=> DeviceIMEINo  
+2=>	Version  
+3=>	Fix  
+
+4=>	Lat  
+5=>	Lng  
+6=>	Altitude  
+
+7=>	Speed  
+8=>	DeviceDate  
+9=>	DeviceTime  
+
+10=> No_Of_Satellites  
+11=> CellName  
+12=> distance  
+
+13=> io_value1  
+14=> io_value2  
+15=> io_value3  
+16=> io_value4  
+17=> io_value5  
+18=> io_value6  
+19=> io_value7  
+20=> io_value8  
+21=> Signal_Strength  
+22=> SupplyVoltage  
+23=> ax;	hdop (Orissa)  
+24=> ay;	cog (Orissa)  
+25=> az;	relay_status (Orissa)  
+26=> mx;  
+27=> my;  
+28=> mz;  
+29=> bx;  
+30=> by;  
+31=> bz;  
+
+
 #### HDFC VIBRATION SAMPLE STRING  
 NORMAL:865733021569413:3.4ALF:1:2839.9060,N:07705.0606,E:186.9:0.0:040515:110237.000:11:"01B9","68CF":0.00:4000:0:0:0:0:0:4:0:0:3.55:70:19:1044:70:19:1044:0:0;0;  
 
