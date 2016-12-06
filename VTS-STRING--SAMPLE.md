@@ -34,7 +34,7 @@ Actual DataString -Normal
 23=> ax;	hdop (Orissa)  
 24=> ay;	cog (Orissa)  
 25=> az;	relay_status (Orissa)  
-26=> mx;        IT
+26=> mx;        IT   
 27=> my;  
 28=> mz;  
 29=> bx;  
