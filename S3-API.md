@@ -5,7 +5,7 @@ http://docs.ceph.com/docs/giant/radosgw/s3/java/
 
 http://stackoverflow.com/questions/7679924/how-to-write-an-s3-object-to-a-file  
 
-### ===========================
+### ========================================================
 makeDirS3(String Path, String DirName)
 return Type: boolean
 True if created or already exixts, false if not created
