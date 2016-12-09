@@ -46,3 +46,6 @@ http://www.ashishpaliwal.com/blog/2015/02/amazon-s3-listing-bucket-contents-prog
 
 http://docs.ceph.com/docs/giant/radosgw/s3/java/  
 
+http://stackoverflow.com/questions/7679924/how-to-write-an-s3-object-to-a-file  
+
+
