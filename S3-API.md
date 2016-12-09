@@ -43,3 +43,6 @@ http://www.freeformatter.com/base64-encoder.html
 
 ### S3 JAVA   
 http://www.ashishpaliwal.com/blog/2015/02/amazon-s3-listing-bucket-contents-programatically/  
+
+http://docs.ceph.com/docs/giant/radosgw/s3/java/  
+
