@@ -177,3 +177,5 @@ netstat -na | grep 'ESTA'
 /etc/apache2/mods-available  
 sudo vim mpm_prefork.conf  
 
+### FIND COMMAND  (Files recursively)  
+find . -type f | wc -l
