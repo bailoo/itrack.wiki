@@ -41,3 +41,5 @@ http://fineuploader.com/demos.html
 http://www.tricksofit.com/2014/10/save-base64-encoded-image-to-file-using-php#.VuFcsOJ97cc  
 http://www.freeformatter.com/base64-encoder.html  
 
+### S3 JAVA   
+http://www.ashishpaliwal.com/blog/2015/02/amazon-s3-listing-bucket-contents-programatically/  
