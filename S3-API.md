@@ -1,3 +1,11 @@
+### S3 JAVA   
+http://www.ashishpaliwal.com/blog/2015/02/amazon-s3-listing-bucket-contents-programatically/  
+
+http://docs.ceph.com/docs/giant/radosgw/s3/java/  
+
+http://stackoverflow.com/questions/7679924/how-to-write-an-s3-object-to-a-file  
+
+### ===========================
 makeDirS3(String Path, String DirName)
 return Type: boolean
 True if created or already exixts, false if not created
@@ -40,12 +48,4 @@ https://thiscouldbebetter.wordpress.com/2013/07/03/converting-a-file-to-a-base64
 http://fineuploader.com/demos.html  
 http://www.tricksofit.com/2014/10/save-base64-encoded-image-to-file-using-php#.VuFcsOJ97cc  
 http://www.freeformatter.com/base64-encoder.html  
-
-### S3 JAVA   
-http://www.ashishpaliwal.com/blog/2015/02/amazon-s3-listing-bucket-contents-programatically/  
-
-http://docs.ceph.com/docs/giant/radosgw/s3/java/  
-
-http://stackoverflow.com/questions/7679924/how-to-write-an-s3-object-to-a-file  
-
 
