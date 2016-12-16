@@ -1,13 +1,18 @@
-Script Writing -Cassandra Backup utility
-ITC Trip -Taseen  
-Beed Plan - Taseen + parwez + rizwan  
-Blue no gps - rizwan  
-Listener - rizwan   
+### PENDING JOBS  
 Admin Users - rizwan  
+Beed Plan - report -rizwan  
+Nimbu mirche api - rizwan
+
+### COMPLETED JOBS  
+Script Writing -Cassandra Backup utility :Done  
+ITC Trip -Taseen  
+Blue no gps - rizwan  :Done  
+Listener - rizwan   :  Done  
+
 ### CASSANDRA BACKUP   
-Instaclustr compaction - rizwan  => script 
+Instaclustr compaction - rizwan  => script  : Done  
 script step :   
-how to take backup (excel csv from cassandra) 
+how to take backup (excel csv from cassandra) :Done  
 
 1. One way you could do it is through the CQL COPY TO/FROM commands, which will allow you to copy out data to a CSV
 you may have issues with COPY TO/FROM on large datasets however  
