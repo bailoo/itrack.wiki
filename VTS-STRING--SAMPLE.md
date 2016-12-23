@@ -2,39 +2,39 @@
 NORMAL:661231031744301:v1.35C:1:2312.5630,N:07726.1914,E:507.5:7.408000:111215:132002.000:13::084424.382812:7:7:4:5:9:7:5:5:0:13.784249:0:0:0:0:1:0;  
 
 ### ACTUAL STRING -ORISSA  
-0=> messageType
-1=> DeviceIMEINo
-2=> IT
-3=> Version
-4=> Fix
+0=> messageType  
+1=> DeviceIMEINo  
+2=> IT  
+3=> Version  
+4=> Fix  
 
-5=> Lat
-6=> Lng
-7=> Altitude
+5=> Lat  
+6=> Lng  
+7=> Altitude  
 
-8=> Speed
-9=> DeviceDate
-10=> DeviceTime
+8=> Speed  
+9=> DeviceDate  
+10=> DeviceTime  
 
-11=> No_Of_Satellites
-12=> CellName
-13=> distance
+11=> No_Of_Satellites  
+12=> CellName  
+13=> distance  
 
-14=> io_value1
-15=> io_value2
-16=> io_value3
-17=> io_value4
-18=> io_value5
-19=> io_value6
-20=> io_value7
-21=> io_value8
-22=> Signal_Strength
-23=> SupplyVoltage
-24=> hdop
-25=> cog
-26=> relay_status
-27=> m1;
-28=> m2;
+14=> io_value1  
+15=> io_value2  
+16=> io_value3  
+17=> io_value4  
+18=> io_value5  
+19=> io_value6  
+20=> io_value7  
+21=> io_value8  
+22=> Signal_Strength  
+23=> SupplyVoltage  
+24=> hdop  
+25=> cog  
+26=> relay_status  
+27=> m1;  
+28=> m2;  
 
 
 #### STORED STRING INDEXES (ORISSA AND OTHERS)  
