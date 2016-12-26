@@ -25,6 +25,7 @@ mysql -u ingenccedb -h ingencce.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p
 ### EXPORT  
 mysqldump -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2016_08_06.sql  
 
+mysqldump -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p nimbu_mirchee_db > nimbu_mirchee_db_2016_12_26.sql  
 
 mysqldump -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p iespl_vts_beta > iespl_vts_beta_2015_08_07.sql  
 
