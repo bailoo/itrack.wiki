@@ -77,4 +77,13 @@ php -m | grep mysql
 
 ### LOCAL DATABASE  
 user : root
-Pass : local#nmdb
+Pass : mysql  
+
+### CHANGE PASSWORD  
+$ mysql -u root -p  
+mysql> use mysql;  
+mysql> update user set password=PASSWORD("NEWPASSWORD") where User='nixcraft';  
+mysql> flush privileges;  
+mysql> quit  
+
+
