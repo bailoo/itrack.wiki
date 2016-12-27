@@ -1,15 +1,20 @@
 ### PENDING JOBS  
 BIOMETRIC JAVA RECIEVER, DATABASE AND OTP MANAGEMENT  
-HOURLY REPORT VTS, REMARK UPDATION  
+HOURLY REPORT VTS, REMARK UPDATION  -Done
 Admin Users - rizwan  
 Beed Plan - report -rizwan  
 Nimbu mirche api - rizwan
+Java listener updation, extra port number/webservice parameter  
+Color coding not visible in root account  
+
 
 ### COMPLETED JOBS  
 Script Writing -Cassandra Backup utility :Done  
 ITC Trip -Taseen  
 Blue no gps - rizwan  :Done  
 Listener - rizwan   :  Done  
+Incremental CCE backup  
+GCM data pushing on mobile  -person tracking  
 
 ### CASSANDRA BACKUP   
 Instaclustr compaction - rizwan  => script  : Done  
