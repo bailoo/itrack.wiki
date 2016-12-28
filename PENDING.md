@@ -1,4 +1,13 @@
 ### PENDING JOBS  
+
+Hourly Remark update- motherdairy
+fix -header  
+remark,auto in left side  
+filter completed and incompleted routes  
+
+Backup cassandra data from december 2015 to december 2016  
+Mobile no not showing in track on map  
+
 BIOMETRIC JAVA RECIEVER, DATABASE AND OTP MANAGEMENT  
 HOURLY REPORT VTS, REMARK UPDATION  -Done
 Admin Users - rizwan  
