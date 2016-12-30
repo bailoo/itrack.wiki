@@ -1,25 +1,26 @@
 ### PENDING JOBS  
+DECEMBER -2016  
+Hourly Remark update- motherdairy -DONE  
+fix -header  -DONE  
+remark,auto in left side  -DONE  
+filter completed and incompleted routes  -DONE  
+edit time next to remark  -DONE  
+Java code -IP and Port updation in all last data listener code  -PARTIAL  
 
-Hourly Remark update- motherdairy
-fix -header  
-remark,auto in left side  
-filter completed and incompleted routes  
-edit time next to remark  
-Java code -IP and Port updation in all last data listener code  
-
-Backup cassandra data from december 2015 to december 2016  
+Backup cassandra data from december 2015 to december 2016  -IN PROCESS  
 Mobile no not showing in track on map  
 
-BIOMETRIC JAVA RECIEVER, DATABASE AND OTP MANAGEMENT  
-HOURLY REPORT VTS, REMARK UPDATION  -Done
-Admin Users - rizwan  
-Beed Plan - report -rizwan  
-Nimbu mirche api - rizwan
+BIOMETRIC JAVA RECIEVER, DATABASE AND OTP MANAGEMENT  -PENDING  
+HOURLY REPORT VTS, REMARK UPDATION  -DONE
+Admin Users - rizwan  -PENDING  
+Beed Plan - report -rizwan  -PENDING  
+Nimbu mirche api - rizwan - IN PROCESS  
 Java listener updation, extra port number/webservice parameter  
-Color coding not visible in root account  
+Color coding not visible in root account  -PENDING  
 
 
 ### COMPLETED JOBS  
+NOVEMBER -2016  
 Script Writing -Cassandra Backup utility :Done  
 ITC Trip -Taseen  
 Blue no gps - rizwan  :Done  
