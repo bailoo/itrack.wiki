@@ -1,4 +1,12 @@
 ### PENDING JOBS  
+PriorityWise  
+FingerPrint  
+Check daily Distance Log status  
+Send Webservice parameter  
+Get separate port for klp  
+Create nimbu mirchee rest apis  
+
+
 DECEMBER -2016  
 Hourly Remark update- motherdairy -DONE  
 fix -header  -DONE  
