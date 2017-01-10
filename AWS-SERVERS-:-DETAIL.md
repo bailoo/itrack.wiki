@@ -7,6 +7,10 @@ IP: 54.209.239.51
 www.itrackanalytics.co.in  
 (OLD analytics-obsolete : 52.6.227.60)  
 
+### 1. Analytics server-2  
+IP: 54.84.134.95   
+
+
 Processes : ITC web services, php motherdairy reports  
 
 ### 3.Listener server-1  
