@@ -20,7 +20,7 @@ mysql -u nimbumirchidb -h nimbumirchi2.c4pqfsdaiccz.us-east-1.rds.amazonaws.com 
 
 ### DB Connect  -ITC  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
-mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
+mysql -u bailoo -h itrackdb2.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p    
 
 ### DB Connect  -CCE  
 mysql -u ingenccedb -h ingencce.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
