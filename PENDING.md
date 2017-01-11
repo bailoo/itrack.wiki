@@ -1,4 +1,16 @@
 ### PENDING JOBS  
+
+listener, itrack/itc webservices, report db changes  
+itrack, itc, milkvending, nimbumirchi website
+
+Step -  
+1. Modify all codes locally, major change- common file for mysql userid/password  
+2. stop all services  
+3. copy database  
+4. copy new codes  
+5. restart services  
+
+
 PriorityWise  
 FingerPrint  
 Check daily Distance Log status  
