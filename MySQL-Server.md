@@ -15,8 +15,11 @@ database: itrack
 
 ### DB Connect  -MAIN  
 mysql -u nimbumirchidb -h nimbumirchi.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
+mysql -u nimbumirchidb -h nimbumirchi2.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
+
 
 ### DB Connect  -ITC  
+mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
 mysql -u bailoo -h itrackdb.c4pqfsdaiccz.us-east-1.rds.amazonaws.com -p  
 
 ### DB Connect  -CCE  
