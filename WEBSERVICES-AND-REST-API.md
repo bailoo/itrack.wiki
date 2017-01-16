@@ -1,3 +1,37 @@
+### WEB SERVICES DETAIL -ITC   
+Aditi-2=>	http://aditigps.com/jsp/Service.jsp?user=parasmaniroadlines&pass=123456      	
+
+Dsmsoft =>	http://traccia.in/wstraccia/service.asmx  	  
+
+Newwaves=>	http://fleetradar24x7.com/android/triplogtpt.php?imei="+vehicleNoString+"&sdt="+startdateGMT1+"&edt="+enddateGMT1  
+
+Riddhi=>	http://118.67.240.88:5009/Service.asmx  
+
+Rivigo=>	http://clientapi.rivigo.com/itc/runningvehicles  
+
+Trimble=>	http://210.210.24.103:8080/SSJS/service/user/json/locationDetails/thirdPartyDataTF?key=KAP5345  
+
+Elixia=>	http://elixiaspeed.com/modules/api/vts/api.php?action=getvehicledata&jsonreq={\"userkey\":\"2d334efa1ea067ff495ebfaed6bb2c8863becdfb\",\"searchstring\":\""+vehicleNoString+"\",\"pageindex\":\"1\",\"pagesize\":\"2\"}"  
+
+FreshExpress=>	http://api.telematics4u.com/TelematicsRESTService/services/ServiceProcess/getAssetLiveByVehicle?UserId=telematics&Password=telematics@2014&VehicleNo="+vehicleNo  
+
+NovireSheetal=>	http://webservice.noviretechnologies.com/ws3/rest/controller/services/%20%7Bmethod:%22ref_CurrentStatusDataSendWF%22,username:%22sheetal_user%22,password:%22vahan7886%22%7D/%7BvehicleNo:%22"+vehicleNo  
+
+AxesTrack=>	http://www.vehicletrack.biz/api/vehlastlocation?token=SZOD53OQYO&vehname="+vehicleNo  
+
+BlackBox=>	http://www.vehicletrack.biz/api/vehlastlocation?token=R98OTD9MON&vehname="+vehicleNo    
+
+Fleetox=>	http://vtrackgps.com/vehicleLatestPositionService/?apiKey=E59DEC71FC9C8FAFC3C331E9E7329&vehicleId="+vehicleNo  
+
+FleetVigil=>	http://118.67.240.88:5009/Service.asmx  
+
+FliTrack=>	http://track24.in/jsp/Service_v.jsp?user=123mother&pass=123mother  
+
+RoseMerta=>	http://203.122.58.217/devicelist/WebService1.asmx  
+
+TMW=>	http://cosmicagps.in/external/api/v2/vehicle/sonai/"+vehicleNo  
+
+
 # VENDORS DETAIL -
 
 ### 1.ADITI (REST API):  
