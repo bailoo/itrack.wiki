@@ -1,3 +1,6 @@
+//###### SEARCH TEXT IN ALL FILES  
+sudo grep -rnw '/mnt/' -e 'http://mmthinkbiz.com/MobileService.aspx'  
+
 ### UBUNTU VERSION   
 lsb_release -d  
 
