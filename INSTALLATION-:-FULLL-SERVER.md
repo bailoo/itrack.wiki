@@ -1,3 +1,6 @@
+### INSTALL NGNIX WEB SERVER IN UBUNTU  
+https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/?_bt=573371260709&_bk=&_bm=&_bn=g&_bg=134448916520&gclid=Cj0KCQiA0p2QBhDvARIsAACSOOOhnBiDV87qDZ_eLwhjcXxD0xHTEYGbiKgdkBhDb6-E4K8m7fd6EpIaAhkeEALw_wcB  
+
 ### GET UBUNTU VERSION   
 lsb_release -a  
 
